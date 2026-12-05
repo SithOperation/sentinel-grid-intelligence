@@ -1,375 +1,5 @@
 [
   {
-    "event_id": "SG-c325ccb2829c",
-    "type": "wildfire",
-    "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
-    "description": "Wildfires",
-    "latitude": 31.0263,
-    "longitude": -86.753737,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T08:15:00+00:00",
-    "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
-    "classification": "eonet_wildfire",
-    "source": [
-      "NASA EONET"
-    ]
-  },
-  {
-    "event_id": "SG-f696ca45c4d7",
-    "type": "earthquake",
-    "title": "M3.01 earthquake — 30 km NW of San Antonio, Puerto Rico",
-    "description": "M 3.0 - 30 km NW of San Antonio, Puerto Rico",
-    "latitude": 18.6953333333333,
-    "longitude": -67.2988333333333,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T08:37:27.680000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540628",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-238b40c73d3d",
-    "type": "earthquake",
-    "title": "M3.29 earthquake — 4 km NW of Little America, Wyoming",
-    "description": "M 3.3 - 4 km NW of Little America, Wyoming",
-    "latitude": 41.5695,
-    "longitude": -109.896166666667,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T09:07:17.810000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80166951",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-ba666fa5b6cf",
-    "type": "earthquake",
-    "title": "M5.1 earthquake — 225 km E of Kuril’sk, Russia",
-    "description": "M 5.1 - 225 km E of Kuril’sk, Russia",
-    "latitude": 45.3331,
-    "longitude": 150.7488,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T10:01:41.758000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-340f18312319",
-    "type": "earthquake",
-    "title": "M4.4 earthquake — 75 km SE of Iwaki, Japan",
-    "description": "M 4.4 - 75 km SE of Iwaki, Japan",
-    "latitude": 36.6745,
-    "longitude": 141.5853,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T10:30:25.853000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf10",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-0d1a9d850341",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Flooding caused by an upstream dam release is expected. * WHERE...Central Yuma County in southwestern Arizona... * WHEN...Until 300 PM MST Monday Dec 07. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 1211 PM MST, Gauge forecasts near Dome show water levels reaching Action Stage by Thursday. Flooding is expected along the Gila River within the warned area. - Some locations that will experience flooding include... Farmlands and low-water crossings along the Gila River. - http://www.weather.gov/safety/flood",
-    "latitude": 32.74095238095238,
-    "longitude": -114.09904761904761,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-02T11:07:32.556193+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.526aee45f6cbd2fb813ab22721508c6369e6f3f0.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-9c2d3815196d",
-    "type": "weather_alert",
-    "title": "Flood Advisory",
-    "description": "...The Flood Advisory is extended for the following rivers in North Carolina... Northeast Cape Fear River Near Burgaw affecting Pender County. Additional information is available at water.noaa.gov/wfo/ilm . The next statement will be issued Wednesday afternoon at noon EST. * WHAT...Flooding caused by excessive rainfall continues. * WHERE...Northeast Cape Fear River near Burgaw. * WHEN...Until late Saturday night. * IMPACTS...At 8.0 feet, Water affects the lowest portions of River Bend Road and River Birch Road. * ADDITIONAL DETAILS... - At 8:30 PM EST Tuesday the stage was 8.3 feet. - Forecast...The river is expected to rise to a crest of 8.4 feet just after midnight tonight. - Advisory stage is 8.0 feet. - Flood stage is 10.0 feet. - weather.gov/safety/flood",
-    "latitude": 34.60285714285714,
-    "longitude": -77.87571428571428,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T11:07:32.556193+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4999cd4512d84aad238d94e6093a03a62ec2f47.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-42c6f53c5b44",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in North Carolina... Contentnea Creek Near Hookerton affecting Pitt, Greene and Lenoir Counties. For the Contentnea Creek...including Hookerton...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Contentnea Creek near Hookerton. * WHEN...Until late Saturday night. * IMPACTS...At 13.0 feet, Minor flooding of low lying areas adjacent to creek can be expected. Several homes threatened by water in northwest Greene County near HWY 58. * ADDITIONAL DETAILS... - At 8:00 PM EST Tuesday the stage was 14.0 feet. - Bankfull stage is 14.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 8:00 PM EST Tuesday was 14.2 feet. - Forecast...The river is expected to fall below flood stage Saturday evening and continue falling to 12.5 feet Sunday evening. - Flood stage is 13.0 feet. - Flood History...This crest compares to a previous crest of 14.2 feet on 12/21/2023. - http://www.weather.gov/safety/flood",
-    "latitude": 35.50875,
-    "longitude": -77.6775,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-02T11:07:32.556193+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1be3f77f46d6c07fd3a73535cfd01d30c03a39db.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-1fcdeead328b",
-    "type": "europe_security",
-    "title": "Eastern Europe isn’t ready for mass casualties, warns Estonian health chief",
-    "description": "POLITICO Europe Defence reported: U.S. Secretary of State Marco Rubio warned Wednesday that the threat of spillover from the Russia-Ukraine war has grown in an \"alarming\" way.",
-    "latitude": 58.6,
-    "longitude": 25.0,
-    "priority": "medium",
-    "threat_level": "LOW",
-    "confidence": 55,
-    "timestamp": "2026-12-02T12:44:57+00:00",
-    "url": "https://www.politico.eu/article/europe-mass-casualty-preparedness-birgit-lao",
-    "classification": "russian_activity",
-    "source": [
-      "POLITICO Europe Defence"
-    ],
-    "status": "single_source",
-    "source_type": "media",
-    "source_perspective": "european_media",
-    "actor_reporting": "UNKNOWN",
-    "actor_subject": "RUSSIA",
-    "source_count": 1,
-    "independent_source_count": 1,
-    "event_cluster_id": "EU-b87540479e7f",
-    "location_precision": "country",
-    "europe_layers": [
-      "eastern_flank",
-      "russian_activity"
-    ]
-  },
-  {
-    "event_id": "SG-6935dc467e7e",
-    "type": "earthquake",
-    "title": "M2.5 earthquake — 57 km SSW of Skwentna, Alaska",
-    "description": "M 2.5 - 57 km SSW of Skwentna, Alaska",
-    "latitude": 61.539,
-    "longitude": -151.925,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T14:39:38.718000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvwqnl",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-1750d2fe1aeb",
-    "type": "earthquake",
-    "title": "M3.7 earthquake — 264 km ESE of Attu Station, Alaska",
-    "description": "M 3.7 - 264 km ESE of Attu Station, Alaska",
-    "latitude": 51.882,
-    "longitude": 176.73,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T14:43:35.276000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvwupm",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-a054668bd638",
-    "type": "earthquake",
-    "title": "M4.6 earthquake — 64 km N of Chickaloon, Alaska",
-    "description": "M 4.6 - 64 km N of Chickaloon, Alaska",
-    "latitude": 62.367,
-    "longitude": -148.29,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T15:46:03.432000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-0fc0d59bf49c",
-    "type": "earthquake",
-    "title": "M5.2 earthquake — 171 km NW of Tobelo, Indonesia",
-    "description": "M 5.2 - 171 km NW of Tobelo, Indonesia",
-    "latitude": 2.9102,
-    "longitude": 127.0155,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T15:59:37.071000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-79ea612a5d76",
-    "type": "earthquake",
-    "title": "M3.5 earthquake — 273 km ESE of Attu Station, Alaska",
-    "description": "M 3.5 - 273 km ESE of Attu Station, Alaska",
-    "latitude": 51.905,
-    "longitude": 176.898,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:00:40.736000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvzjiv",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-bc1612fb1c3a",
-    "type": "earthquake",
-    "title": "M2.47 earthquake — 1 km N of The Geysers, CA",
-    "description": "M 2.5 - 1 km N of The Geysers, CA",
-    "latitude": 38.7831649780273,
-    "longitude": -122.754997253418,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:01:59.230000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472811",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-c34275a492bb",
-    "type": "earthquake",
-    "title": "M2.6 earthquake — 141 km WSW of Adak, Alaska",
-    "description": "M 2.6 - 141 km WSW of Adak, Alaska",
-    "latitude": 51.285,
-    "longitude": -178.449,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:12:20.564000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvzthi",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-168593ebb1a2",
-    "type": "earthquake",
-    "title": "M4 earthquake — 261 km ESE of Attu Station, Alaska",
-    "description": "M 4.0 - 261 km ESE of Attu Station, Alaska",
-    "latitude": 51.671,
-    "longitude": 176.5,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:12:54.537000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvztzo",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-c2f282bc1e53",
-    "type": "earthquake",
-    "title": "M2.5 earthquake — 13 km SSE of Pearsall, Texas",
-    "description": "M 2.5 - 13 km SSE of Pearsall, Texas",
-    "latitude": 28.78,
-    "longitude": -99.042,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:25:26.040000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xseyav",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-4a63dcac9494",
-    "type": "earthquake",
-    "title": "M2.48 earthquake — 20 km SSW of Santa Cruz, CA",
-    "description": "M 2.5 - 20 km SSW of Santa Cruz, CA",
-    "latitude": 36.8021659851074,
-    "longitude": -122.086334228516,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:31:39.790000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472826",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-ad15615dc21a",
-    "type": "earthquake",
-    "title": "M3.5 earthquake — 290 km ESE of Attu Station, Alaska",
-    "description": "M 3.5 - 290 km ESE of Attu Station, Alaska",
-    "latitude": 51.685,
-    "longitude": 177.0,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:36:15.681000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwaoef",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-22dcb13e0ed8",
-    "type": "earthquake",
-    "title": "M5.1 earthquake — West Chile Rise",
-    "description": "M 5.1 - West Chile Rise",
-    "latitude": -36.3028,
-    "longitude": -97.5884,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-02T16:51:04.571000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
     "event_id": "SG-db49e94a9158",
     "type": "earthquake",
     "title": "M3.4 earthquake — Rat Islands, Aleutian Islands, Alaska",
@@ -2407,7 +2037,7 @@
     ]
   },
   {
-    "event_id": "SG-0082fa0ccb45",
+    "event_id": "SG-684e27c9b6d3",
     "type": "earthquake",
     "title": "M2.6 earthquake — 141 km S of Unalaska, Alaska",
     "description": "M 2.6 - 141 km S of Unalaska, Alaska",
@@ -3173,125 +2803,6 @@
     ]
   },
   {
-    "event_id": "SG-b119560d0df0",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...Central Yuma County in southwestern Arizona... * WHEN...Until 300 PM MST Monday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 201 PM MST, Gauge forecasts near Dome show water levels reaching Action Stage by Saturday. Flooding is expected along the Gila River within the warned area. - Some locations that will experience flooding include... Farmlands and low-water crossings along the Gila River. - http://www.weather.gov/safety/flood",
-    "latitude": 32.74095238095238,
-    "longitude": -114.09904761904761,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.634e14919cbad45acc1894c38bf9ac8bd7129f4c.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-25391ff7bfa0",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Small stream flooding caused by excessive rainfall continues. * WHERE...Vamori Wash, Central Pima County in southeastern Arizona... * WHEN...Until 845 AM MST Saturday. * IMPACTS...Flooding of low-lying and flood-prone locations along the Vamori Wash are imminent or occurring. * ADDITIONAL DETAILS... - At 221 PM MST, a river gauge along the Vamori Wash at Kom Vo reported the flow in Vamori Wash is at 9.83 feet and holding steady above Minor Flood Stage. The streamflow is forecast to drop below flood stage early Saturday morning with a more rapid drop in levels as the day progresses Saturday. Flooding impacts are ongoing along and near the Vamori Wash. At Flood Stage, the Highway 21 bridge can become impassable. - Flooding impacts will continue, but only very minimal additional rainfall is expected. - Some locations that will experience flooding include... Santa Cruz and Kupk. - Http://www.weather.gov/safety/flood",
-    "latitude": 31.88076923076923,
-    "longitude": -112.29923076923077,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9fbe4427d28a45f8e995693ef2665a84980393cf.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-4588656829db",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...The Little Colrado River near Birdsprings... * WHEN...Until 500 PM MST Monday. * IMPACTS...Flooding over the approaches to the Navajo Route 71 bridge near Birdsprings. Deadly flooding over low-water crossings * ADDITIONAL DETAILS... - At 1221 PM MST, a river guage on the Little Colorado River near Winslow peaked near 15.48 feet, with downstream impacts within Birdsprings. Observations suggest the river has reach its crest and forecast have the Little Colorado River slowly subsiding over the next few days. - This includes the following creeks, washes and rivers... Little Colorado River Additional rainfall amounts up to 0.5 inches are possible through tonight. Flooding is occurring along the Little Colorado River near Bird Springs. - For Little Colorado at Winslow: At 10:00am MST the stage was 15.48 feet. Flood Stage is 19.0 feet. Forecast: A crest of 15.46 feet is expected at 11:00am MST Friday. - Some locations that will experience flooding include... Birdsprings. - Additional information is available at weather.gov/flagstaff.",
-    "latitude": 35.20411764705882,
-    "longitude": -110.79235294117647,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec6ad8fd3bc121b01871ad1be8c32c023587ff4.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-a13a2efd7941",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Flooding caused by upstream dam release continues. * WHERE...Maricopa County in south central Arizona... * WHEN...Until 1100 AM MST Monday. * IMPACTS...Flooding of low water crossings across the Salt River downstream of Tempe Town Lake is imminent or occurring. * ADDITIONAL DETAILS... - At 1020 AM MST, Water releases from Tempe Town Lake Dam are expected to cause flooding in the warned area, impacting low water crossings downstream of Tempe Town Lake. A streamflow gauge located along the Salt River near 7th Avenue is reporting flow near 3000 cfs, above alarm stage. - Flooding is occurring along the Salt River. - http://www.weather.gov/safety/flood",
-    "latitude": 33.41470588235294,
-    "longitude": -112.08000000000001,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c7158abb57b729e1460efd1e2d9a48058a68368.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-a7f6c6dbf361",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Small stream flooding caused by excessive rainfall continues. * WHERE...Southeastern Inyo County in south central California... San Bernardino County in southern California south of Tecopa... * WHEN...Until 100 AM PST. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 1042 PM PST, USGS gauge at Tecopa reported 12.41 ft and was above flood stage. The river has crested and is starting to fall. Flooding is already occurring in the warned area. - Some locations that will experience flooding include... Tecopa and Old Spanish Trails Highway. - http://www.weather.gov/safety/flood",
-    "latitude": 35.72923076923077,
-    "longitude": -116.24615384615385,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51971c30edf896f3196e100a63f1b43ae295437e.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-2b1be271265f",
-    "type": "weather_alert",
-    "title": "Flood Advisory",
-    "description": "* WHAT...Urban area and small stream flooding caused by excessive rainfall is expected. * WHERE...Southeastern Jefferson County in central Alabama... * WHEN...Until 230 AM CST. * IMPACTS...Minor flooding in low-lying and poor drainage areas. * ADDITIONAL DETAILS... - At 1225 AM CST, Doppler radar indicated heavy rain due to thunderstorms. This will cause urban and small stream flooding. - Some locations that will experience flooding include... Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Mountain Brook, Trussville, Hueytown, Irondale, Leeds, Fairfield, Pleasant Grove, Midfield, Brighton, Lipscomb, Samford University, Five Points South, U.A.B. Campus and Regions Field.",
-    "latitude": 33.47666666666667,
-    "longitude": -86.66857142857143,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6927e044675f83de4ee49557383d78bc33369de9.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-401f12ad7897",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Flooding caused by upstream dam release continues. * WHERE...Maricopa County in south central Arizona... * WHEN...Until 1100 AM MST Monday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. * ADDITIONAL DETAILS... - At 758 PM MST, Upstream releases from Bartlett Dam are expected to cause flooding in the warned area. Latest SRP report indicates that releases are around 6000 cfs. - Flooding is occurring along the Verde River. - Some locations that will experience flooding include... Rio Verde and Fort McDowell. - http://www.weather.gov/safety/flood",
-    "latitude": 33.70666666666667,
-    "longitude": -111.65944444444445,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9cf27d45aff671aca889ebff5a5e22603c1cdbae.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-32ac563450c9",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -3360,6 +2871,295 @@
     ]
   },
   {
+    "event_id": "SG-34c510e84252",
+    "type": "earthquake",
+    "title": "M4.5 earthquake — 237 km WSW of Adak, Alaska",
+    "description": "M 4.5 - 237 km WSW of Adak, Alaska",
+    "latitude": 51.467,
+    "longitude": 179.999,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T07:57:10.392000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaxhvl",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-7b063c3e1f08",
+    "type": "earthquake",
+    "title": "M3.9 earthquake — 272 km ESE of Attu Station, Alaska",
+    "description": "M 3.9 - 272 km ESE of Attu Station, Alaska",
+    "latitude": 51.754,
+    "longitude": 176.754,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T08:06:15.174000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaxqjb",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-833489ddbc12",
+    "type": "earthquake",
+    "title": "M3.7 earthquake — 235 km WSW of Adak, Alaska",
+    "description": "M 3.7 - 235 km WSW of Adak, Alaska",
+    "latitude": 51.469,
+    "longitude": -179.981,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T08:09:07.840000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaxsfd",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-0b97d323e87e",
+    "type": "earthquake",
+    "title": "M4.5 earthquake — 23 km W of Palora, Ecuador",
+    "description": "M 4.5 - 23 km W of Palora, Ecuador",
+    "latitude": -1.7153,
+    "longitude": -78.172,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T09:12:04.372000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-88fa135c57c6",
+    "type": "earthquake",
+    "title": "M4.7 earthquake — South Sandwich Islands region",
+    "description": "M 4.7 - South Sandwich Islands region",
+    "latitude": -58.0161,
+    "longitude": -26.1258,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T09:17:40.229000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-736178349612",
+    "type": "earthquake",
+    "title": "M4.7 earthquake — 40 km SSE of San Mateo del Mar, Mexico",
+    "description": "M 4.7 - 40 km SSE of San Mateo del Mar, Mexico",
+    "latitude": 15.863,
+    "longitude": -94.8575,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T10:40:51.235000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-afddcc226c24",
+    "type": "earthquake",
+    "title": "M3.33 earthquake — 62 km NNE of Punta Cana, Dominican Republic",
+    "description": "M 3.3 - 62 km NNE of Punta Cana, Dominican Republic",
+    "latitude": 19.0743333333333,
+    "longitude": -68.1101666666667,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T11:54:39.410000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540873",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-1f2cad6c461a",
+    "type": "earthquake",
+    "title": "M4.6 earthquake — 55 km NNE of Tocopilla, Chile",
+    "description": "M 4.6 - 55 km NNE of Tocopilla, Chile",
+    "latitude": -21.605,
+    "longitude": -70.0729,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T12:46:55.631000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-8f33bb4197bb",
+    "type": "earthquake",
+    "title": "M4.8 earthquake — 237 km SSE of Sarangani, Philippines",
+    "description": "M 4.8 - 237 km SSE of Sarangani, Philippines",
+    "latitude": 3.4155,
+    "longitude": 126.2691,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T13:06:22.298000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-0c29f7062f59",
+    "type": "earthquake",
+    "title": "M3.3 earthquake — 28 km WSW of Nanwalek, Alaska",
+    "description": "M 3.3 - 28 km WSW of Nanwalek, Alaska",
+    "latitude": 59.222,
+    "longitude": -152.337,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T13:38:41.406000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybirwg",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-5ec47f164f0d",
+    "type": "earthquake",
+    "title": "M4.9 earthquake — 108 km SE of Ozernovskiy, Russia",
+    "description": "M 4.9 - 108 km SE of Ozernovskiy, Russia",
+    "latitude": 50.8727,
+    "longitude": 157.6904,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T13:56:00.099000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-308dd287553f",
+    "type": "earthquake",
+    "title": "M2.58 earthquake — 8 km E of Pāhala, Hawaii",
+    "description": "M 2.6 - 8 km E of Pāhala, Hawaii",
+    "latitude": 19.1979999542236,
+    "longitude": -155.39599609375,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T14:20:59.380000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080572",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-006e91811f69",
+    "type": "earthquake",
+    "title": "M2.87 earthquake — 9 km WSW of Manhattan Beach, CA",
+    "description": "M 2.9 - 9 km WSW of Manhattan Beach, CA",
+    "latitude": 33.84733,
+    "longitude": -118.503,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:50:58.190000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585872",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-b119560d0df0",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...Central Yuma County in southwestern Arizona... * WHEN...Until 300 PM MST Monday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. Low-water crossings are inundated with water and may not be passable. * ADDITIONAL DETAILS... - At 201 PM MST, Gauge forecasts near Dome show water levels reaching Action Stage by Saturday. Flooding is expected along the Gila River within the warned area. - Some locations that will experience flooding include... Farmlands and low-water crossings along the Gila River. - http://www.weather.gov/safety/flood",
+    "latitude": 32.74095238095238,
+    "longitude": -114.09904761904761,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.634e14919cbad45acc1894c38bf9ac8bd7129f4c.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-4588656829db",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Flooding caused by excessive rainfall continues. * WHERE...The Little Colrado River near Birdsprings... * WHEN...Until 500 PM MST Monday. * IMPACTS...Flooding over the approaches to the Navajo Route 71 bridge near Birdsprings. Deadly flooding over low-water crossings * ADDITIONAL DETAILS... - At 1221 PM MST, a river guage on the Little Colorado River near Winslow peaked near 15.48 feet, with downstream impacts within Birdsprings. Observations suggest the river has reach its crest and forecast have the Little Colorado River slowly subsiding over the next few days. - This includes the following creeks, washes and rivers... Little Colorado River Additional rainfall amounts up to 0.5 inches are possible through tonight. Flooding is occurring along the Little Colorado River near Bird Springs. - For Little Colorado at Winslow: At 10:00am MST the stage was 15.48 feet. Flood Stage is 19.0 feet. Forecast: A crest of 15.46 feet is expected at 11:00am MST Friday. - Some locations that will experience flooding include... Birdsprings. - Additional information is available at weather.gov/flagstaff.",
+    "latitude": 35.20411764705882,
+    "longitude": -110.79235294117647,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec6ad8fd3bc121b01871ad1be8c32c023587ff4.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-a13a2efd7941",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Flooding caused by upstream dam release continues. * WHERE...Maricopa County in south central Arizona... * WHEN...Until 1100 AM MST Monday. * IMPACTS...Flooding of low water crossings across the Salt River downstream of Tempe Town Lake is imminent or occurring. * ADDITIONAL DETAILS... - At 1020 AM MST, Water releases from Tempe Town Lake Dam are expected to cause flooding in the warned area, impacting low water crossings downstream of Tempe Town Lake. A streamflow gauge located along the Salt River near 7th Avenue is reporting flow near 3000 cfs, above alarm stage. - Flooding is occurring along the Salt River. - http://www.weather.gov/safety/flood",
+    "latitude": 33.41470588235294,
+    "longitude": -112.08000000000001,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c7158abb57b729e1460efd1e2d9a48058a68368.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-401f12ad7897",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Flooding caused by upstream dam release continues. * WHERE...Maricopa County in south central Arizona... * WHEN...Until 1100 AM MST Monday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is occurring. * ADDITIONAL DETAILS... - At 758 PM MST, Upstream releases from Bartlett Dam are expected to cause flooding in the warned area. Latest SRP report indicates that releases are around 6000 cfs. - Flooding is occurring along the Verde River. - Some locations that will experience flooding include... Rio Verde and Fort McDowell. - http://www.weather.gov/safety/flood",
+    "latitude": 33.70666666666667,
+    "longitude": -111.65944444444445,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9cf27d45aff671aca889ebff5a5e22603c1cdbae.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
     "event_id": "SG-630ec483d94f",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -3369,7 +3169,7 @@
     "priority": "high",
     "threat_level": "HIGH",
     "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cacc65dd157552dbd3717761ffc5cf65ac658813.001.1",
     "classification": "severe_weather_alert",
     "source": [
@@ -3386,7 +3186,7 @@
     "priority": "medium",
     "threat_level": "MEDIUM",
     "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9b0aa12cfe3374e3eeb2df7838e414d9d389476.002.1",
     "classification": "severe_weather_alert",
     "source": [
@@ -3403,8 +3203,93 @@
     "priority": "medium",
     "threat_level": "MEDIUM",
     "confidence": 100,
-    "timestamp": "2026-12-05T07:50:34.659435+00:00",
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9b0aa12cfe3374e3eeb2df7838e414d9d389476.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-88c913425f17",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Astor affecting Lake and Volusia Counties. .Prior heavy rainfall working its way through the basin will cause levels on the St Johns River at Astor to remain steady around 4.3 feet early this weekend, declining very slowly through Major Flood Stage next week. For the St. Johns River...including Astor...Major flooding is forecast. * WHAT...Major flooding is occurring and is forecast. * WHERE...St Johns River near Astor. * WHEN...Until further notice. * IMPACTS...At 4.5 feet, Major widespread and long duration flooding occurs, with water rescues and evacuations necessary. Most low-lying homes become uninhabitable due to 2 to 3 feet water depth in many areas of the community on or near the river. Water reaches Front Street south of SR-40. Areas off of Riveredge Drive are inaccessible. Water surrounds and enters homes on Riverview Drive and Claire Street. Most areas near the Astor Landing Campground are inaccessible due to knee-deep water. * ADDITIONAL DETAILS... - At 10:30 AM EST Saturday the stage was 4.3 feet. - Bankfull stage is 2.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM EST Saturday was 4.3 feet. - Forecast...The river will remain steady around 4.3 feet early this weekend. The river is forecast to fall to 4.1 feet toward the middle of next week. - Flood stage is 2.3 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 29.186,
+    "longitude": -81.536,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41650ac9e443b2e0950d05cd55cc77bbcdb6b80b.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-cc6df024b933",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Above Lake Harney affecting Seminole County. .Heavy rainfall near and upstream of Lake Harney near Geneva has caused water levels on the St Johns River to crest above the previous record flood stage. The river is forecast to slowly decline, and it will be several weeks before levels drop below Major Flood Stage. For the St. Johns River...including Above Lake Harney...Major flooding is forecast. * WHAT...Major flooding is occurring and forecast. The crest has exceeded the previous flood of record. * WHERE...St Johns River near Above Lake Harney. * WHEN...Until further notice. * IMPACTS...At 10.8 feet, Water covers State Road 46 and it may become impassable near Jungle Road and Prevatt Road. Standing water on secondary roads near the river deepens to more than three feet in some areas. Flooding becomes more significant to structures and marinas from above Lake Harney to the Lake Jesup area. * ADDITIONAL DETAILS... - At 9:30 AM EST Saturday the stage was 12.5 feet. - Bankfull stage is 6.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:30 AM EST Saturday was 12.6 feet. - Forecast...The river is expected to decline very slowly while remaining in Major Flood Stage for the foreseeable future. - Flood stage is 8.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 28.692,
+    "longitude": -81.10600000000001,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9adb51f0f175a7007d78a6eca4850fb8a9d4e2a8.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-4dc2266edc58",
+    "type": "weather_alert",
+    "title": "Flood Advisory",
+    "description": "...The Flood Advisory continues for the following rivers in New Mexico... Rio Chama Below Chamita affecting Rio Arriba County. * WHAT...Flooding caused by upstream dam release continues. * WHERE...Rio Chama below Chamita. * WHEN...Until further notice. * IMPACTS...At 5.5 feet, Bankfull stage. Properties immediately adjacent to the river upstream of the bridge on SR-74 and especially near the junction with the Rio Ojo Caliente may see water encroach onto low lying areas. * ADDITIONAL DETAILS... - At 7:00 AM MST Saturday the stage was 5.7 feet. - Bankfull stage is 5.5 feet. - Forecast...The river is expected to remain steady below flood stage at 5.7 feet. - Action stage is 5.5 feet. - Flood stage is 6.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 36.07,
+    "longitude": -106.11600000000001,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00358bb5b2bcf5517a7e3b8943b8913f32099637.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-9c51478f5950",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Small stream flooding caused by excessive rainfall is now occurring. * WHERE...Gila County in east central Arizona... * WHEN...Until noon MST Saturday. * IMPACTS...Flooding of rivers, creeks, streams, and other low-lying and flood-prone locations is imminent or occurring. * ADDITIONAL DETAILS... - At 349 AM MST, a streamflow gauge on Tonto Creek, upstream from Tonto Basin showed water levels recently went above action stage and is currently at 4.70 feet. Flooding is ongoing in the warned area. Low water crossings in the Tonto Basin will become impassable while flow remains above action stage. - Some locations that will experience flooding include... Tonto Basin. - http://www.weather.gov/safety/flood",
+    "latitude": 33.848571428571425,
+    "longitude": -111.26428571428572,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1a8b86b21e3853a35a148d672c253afa60cb8b3.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-99b980578028",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Small stream flooding caused by excessive rainfall continues. * WHERE...Vamori Wash, Central Pima County in southeastern Arizona... * WHEN...Until 845 PM MST Saturday. * IMPACTS...Flooding of low-lying and flood-prone locations along the Vamori Wash are imminent or occurring. * ADDITIONAL DETAILS... - At 242 AM MST, a river gauge along the Vamori Wash at Kom Vo reported the flow in Vamori Wash is at 9.76 feet and holding steady around Minor Flood Stage. The streamflow is forecast to drop below flood stage during the day today. Flooding impacts are ongoing along and near the Vamori Wash. At Flood Stage, the Highway 21 bridge can become impassable. - Flooding impacts will continue, but only very minimal additional rainfall is expected. - Some locations that will experience flooding include... Santa Cruz and Kupk. - Http://www.weather.gov/safety/flood",
+    "latitude": 31.88076923076923,
+    "longitude": -112.29923076923077,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-05T16:54:14.096318+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6601b0be575d6c1cc534b43ef45aa58ba9b2ef8f.001.1",
     "classification": "severe_weather_alert",
     "source": [
       "National Weather Service"
