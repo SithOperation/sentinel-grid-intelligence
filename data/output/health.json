@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-07T02:46:24.375949+00:00",
+  "generated": "2026-12-07T12:53:19.755004+00:00",
   "status": "degraded",
   "degraded": true,
   "stale": false,
   "stale_after_minutes": 390,
-  "published_event_count": 1348,
+  "published_event_count": 1316,
   "freshness": {
-    "oldest_event": "2026-12-04T03:16:56.077000+00:00",
-    "newest_event": "2026-12-07T02:46:24.375949+00:00",
+    "oldest_event": "2026-12-04T13:13:26.699000+00:00",
+    "newest_event": "2026-12-07T12:53:19.755004+00:00",
     "age_minutes": 0.0
   },
   "sources": [
@@ -16,26 +16,26 @@
       "source": "conflict",
       "enabled": true,
       "status": "ok",
-      "event_count": 20,
+      "event_count": 17,
       "duration_ms": 3,
-      "checked_at": "2026-12-07T02:46:25.808254+00:00",
-      "last_success": "2026-12-07T02:46:25.808254+00:00",
+      "checked_at": "2026-12-07T12:53:21.309315+00:00",
+      "last_success": "2026-12-07T12:53:21.309315+00:00",
       "error": null
     },
     {
       "source": "europe_security",
       "enabled": true,
       "status": "partial",
-      "event_count": 14,
-      "duration_ms": 912,
-      "checked_at": "2026-12-07T02:46:26.720341+00:00",
+      "event_count": 15,
+      "duration_ms": 975,
+      "checked_at": "2026-12-07T12:53:22.284503+00:00",
       "last_success": null,
       "error": "reddit_credibledefense: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CredibleDefense/new/.rss; reddit_europe: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/europe/new/.rss; reddit_worldnews: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/worldnews/new/.rss; reddit_geopolitics: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/geopolitics/new/.rss; reddit_poland: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/poland/new/.rss; reddit_ukraine: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/ukraine/new/.rss; reddit_ukrainewarvideoreport: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/UkraineWarVideoReport/new/.rss; reddit_combatfootage: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CombatFootage/new/.rss",
       "metrics": {
         "sources_configured": 12,
         "items_received": 31,
-        "relevant_observations": 14,
-        "event_clusters": 14,
+        "relevant_observations": 15,
+        "event_clusters": 15,
         "source_failures": 8
       }
     },
@@ -44,9 +44,9 @@
       "enabled": true,
       "status": "ok",
       "event_count": 2,
-      "duration_ms": 419,
-      "checked_at": "2026-12-07T02:46:27.139166+00:00",
-      "last_success": "2026-12-07T02:46:27.139166+00:00",
+      "duration_ms": 348,
+      "checked_at": "2026-12-07T12:53:22.632158+00:00",
+      "last_success": "2026-12-07T12:53:22.632158+00:00",
       "error": null,
       "metrics": {
         "records_received": 200,
@@ -61,8 +61,8 @@
       "enabled": true,
       "status": "no_data",
       "event_count": 0,
-      "duration_ms": 419,
-      "checked_at": "2026-12-07T02:46:27.139310+00:00",
+      "duration_ms": 348,
+      "checked_at": "2026-12-07T12:53:22.632302+00:00",
       "last_success": null,
       "error": null,
       "metrics": {
@@ -77,36 +77,36 @@
       "source": "usgs_earthquakes",
       "enabled": true,
       "status": "ok",
-      "event_count": 47,
-      "duration_ms": 109,
-      "checked_at": "2026-12-07T02:46:27.248014+00:00",
-      "last_success": "2026-12-07T02:46:27.248014+00:00",
+      "event_count": 48,
+      "duration_ms": 134,
+      "checked_at": "2026-12-07T12:53:22.766466+00:00",
+      "last_success": "2026-12-07T12:53:22.766466+00:00",
       "error": null,
       "metrics": {
-        "records_received": 47,
-        "records_accepted": 47,
+        "records_received": 48,
+        "records_accepted": 48,
         "records_rejected": 0,
-        "response_size_bytes": 33752,
-        "provider_generated": "2026-12-07T02:45:42+00:00"
+        "response_size_bytes": 34514,
+        "provider_generated": "2026-12-07T12:52:42+00:00"
       }
     },
     {
       "source": "nws_weather_alerts",
       "enabled": true,
       "status": "ok",
-      "event_count": 630,
-      "duration_ms": 259,
-      "checked_at": "2026-12-07T02:46:27.507072+00:00",
-      "last_success": "2026-12-07T02:46:27.507072+00:00",
+      "event_count": 667,
+      "duration_ms": 219,
+      "checked_at": "2026-12-07T12:53:22.985973+00:00",
+      "last_success": "2026-12-07T12:53:22.985973+00:00",
       "error": null,
       "metrics": {
-        "records_received": 631,
-        "records_accepted": 630,
+        "records_received": 668,
+        "records_accepted": 667,
         "records_rejected": 1,
-        "missing_geometry": 580,
+        "missing_geometry": 636,
         "expired_alerts": 0,
         "test_messages": 1,
-        "response_size_bytes": 2863097
+        "response_size_bytes": 2903164
       }
     },
     {
@@ -114,9 +114,9 @@
       "enabled": true,
       "status": "ok",
       "event_count": 10,
-      "duration_ms": 1653,
-      "checked_at": "2026-12-07T02:46:29.160344+00:00",
-      "last_success": "2026-12-07T02:46:29.160344+00:00",
+      "duration_ms": 1922,
+      "checked_at": "2026-12-07T12:53:24.908289+00:00",
+      "last_success": "2026-12-07T12:53:24.908289+00:00",
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "no_data",
       "event_count": 0,
       "duration_ms": 0,
-      "checked_at": "2026-12-07T02:46:29.160549+00:00",
+      "checked_at": "2026-12-07T12:53:24.908507+00:00",
       "last_success": null,
       "error": null,
       "metrics": {
@@ -147,7 +147,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -157,7 +157,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -167,7 +167,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -177,7 +177,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -187,7 +187,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -197,7 +197,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -207,7 +207,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -217,7 +217,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -227,7 +227,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -237,7 +237,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -247,7 +247,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -257,7 +257,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -267,7 +267,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -277,7 +277,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -287,7 +287,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -297,7 +297,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -307,7 +307,7 @@
         "status": "unavailable",
         "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -317,7 +317,7 @@
         "status": "unavailable",
         "reason": "blocked",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-07T02:46:24.375949+00:00",
+        "last_attempt_at": "2026-12-07T12:53:19.755004+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
