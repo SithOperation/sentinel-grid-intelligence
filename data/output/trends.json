@@ -1,36 +1,35 @@
 {
-  "total_events": 970,
+  "total_events": 1081,
   "event_types": {
-    "earthquake": 113,
-    "weather_alert": 819,
-    "conflict": 27,
+    "earthquake": 117,
+    "conflict": 31,
     "humanitarian": 9,
+    "weather_alert": 922,
     "tropical_cyclone": 2
   },
   "threat_levels": {
-    "MEDIUM": 787,
-    "HIGH": 177,
-    "CRITICAL": 6
+    "MEDIUM": 863,
+    "HIGH": 216,
+    "CRITICAL": 2
   },
   "priority_levels": {
-    "medium": 777,
-    "high": 189,
-    "critical": 4
+    "medium": 853,
+    "high": 228
   },
   "sources": {
-    "USGS Earthquake Hazards Program": 113,
-    "National Weather Service": 819,
+    "USGS Earthquake Hazards Program": 117,
     "UN News": 13,
-    "BBC World News": 14,
-    "GDACS": 11,
+    "BBC World News": 18,
+    "GDACS": 12,
+    "National Weather Service": 922,
     "NASA EONET": 2
   },
   "regions": {
-    "Unknown": 141,
-    "United States": 819,
-    "Ukraine": 4,
+    "Unknown": 148,
+    "Ukraine": 5,
     "Israel": 5,
+    "United States": 922,
     "China": 1
   },
-  "average_confidence": 99.4
+  "average_confidence": 99.38
 }
