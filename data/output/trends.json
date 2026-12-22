@@ -1,43 +1,44 @@
 {
-  "total_events": 2354,
+  "total_events": 2125,
   "event_types": {
-    "weather_alert": 2202,
-    "wildfire": 1,
-    "earthquake": 124,
-    "conflict": 19,
-    "humanitarian": 5,
-    "europe_security": 3
+    "earthquake": 121,
+    "conflict": 23,
+    "weather_alert": 1971,
+    "europe_security": 6,
+    "humanitarian": 3,
+    "tropical_cyclone": 1
   },
   "threat_levels": {
-    "HIGH": 607,
-    "MEDIUM": 1723,
-    "CRITICAL": 21,
-    "LOW": 3
+    "MEDIUM": 1539,
+    "HIGH": 557,
+    "CRITICAL": 24,
+    "LOW": 5
   },
   "priority_levels": {
-    "high": 613,
-    "medium": 1723,
-    "critical": 18
+    "medium": 1542,
+    "high": 564,
+    "critical": 19
   },
   "sources": {
-    "National Weather Service": 2202,
-    "NASA EONET": 1,
-    "USGS Earthquake Hazards Program": 124,
-    "BBC World News": 15,
-    "GDACS": 8,
-    "UN News": 4,
-    "POLITICO Europe Defence": 3
+    "USGS Earthquake Hazards Program": 121,
+    "BBC World News": 18,
+    "National Weather Service": 1971,
+    "GDACS": 6,
+    "UN News": 5,
+    "POLITICO Europe Defence": 6,
+    "NASA EONET": 1
   },
   "regions": {
-    "United States": 2196,
-    "Unknown": 138,
-    "Ukraine": 4,
+    "Unknown": 134,
     "Israel": 2,
-    "Iran": 2,
+    "United States": 1968,
+    "Iran": 3,
+    "Ukraine": 7,
     "Lebanon": 2,
-    "China": 8,
+    "China": 6,
     "Lithuania": 1,
-    "Russia": 1
+    "Russia": 1,
+    "Palestine": 1
   },
-  "average_confidence": 99.77
+  "average_confidence": 99.65
 }

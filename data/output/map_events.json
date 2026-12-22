@@ -1,328 +1,5 @@
 [
   {
-    "event_id": "SG-9debc009c7f9",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning is extended for the following rivers in Florida... Santa Fe River At Fort White affecting Gilchrist and Columbia Counties. ...The Flood Warning continues for the following rivers in Florida... Santa Fe River near High Springs affecting Alachua and Columbia Counties. Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties. Santa Fe River Near Worthington Springs affecting Union and Alachua Counties. Additional information is available at https://water.weather.gov/wfo/JAX The next statement will be issued Saturday evening at 830 PM EST. * WHAT...Minor flooding is forecast. * WHERE...Santa Fe River near High Springs. * WHEN...From Saturday afternoon to Wednesday evening. * IMPACTS...At 33.0 feet, High water will begin to impact docks and boat ramps in the area. At 34.2 feet, Florida Fish and Wildlife Commission begins enforcement of a no wake zone on the Santa Fe River from the River Rise in O'Leno State Park downstream to the center line of the US 27 Bridge. At 35.0 feet, Wooded areas along the river begin to flood. The boat ramp south of US-441 in Alachua County is inaccessible above this level. At 37.0 feet, Water begins to approach two residences along the river at the end of Southeast Resort Circle in Columbia County. The boat ramp near the US-27 bridge in Columbia County begins to flood at this level. * ADDITIONAL DETAILS... - At 7:45 PM EST Friday the stage was 34.2 feet. - Forecast...The river is expected to rise above flood stage tomorrow afternoon to a crest of 35.7 feet Sunday evening. It will then fall below flood stage early Wednesday afternoon. - Flood stage is 35.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 29.843333333333334,
-    "longitude": -82.63,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-19T10:56:39.940363+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef893b5e97639b338548aec36b973a166d607a4c.002.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-094f5d273eeb",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Florida... Peace River At Arcadia at SR 70 affecting DeSoto County. For the Peace...including Bartow, Zolfo Springs at SR 17, Arcadia at SR 70...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Peace River at Arcadia at SR 70. * WHEN...Until Tuesday afternoon. * IMPACTS...At 12.0 feet, The Girl Scout camp floods. * ADDITIONAL DETAILS... - At 7:30 PM EST Friday the stage was 12.1 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:30 PM EST Friday was 12.1 feet. - Forecast...The river is expected to fall below flood stage Tuesday morning and continue falling to 10.2 feet Wednesday evening. - Flood stage is 11.0 feet. - Flood History...This crest compares to a previous crest of 12.1 feet on 01/29/1958. - https://www.weather.gov/safety/flood",
-    "latitude": 27.21166666666667,
-    "longitude": -81.88666666666667,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-19T10:56:39.940363+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93da0b6b47d0bb9b54aa1bf13123cefab0de2bcb.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-731e5187554e",
-    "type": "wildfire",
-    "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
-    "description": "Wildfires",
-    "latitude": 31.12416667,
-    "longitude": -93.79166667,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T11:11:00+00:00",
-    "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
-    "classification": "eonet_wildfire",
-    "source": [
-      "NASA EONET"
-    ]
-  },
-  {
-    "event_id": "SG-8c6576a9c6b9",
-    "type": "earthquake",
-    "title": "M2.57 earthquake — 17 km S of Rancho Palos Verdes, CA",
-    "description": "M 2.6 - 17 km S of Rancho Palos Verdes, CA",
-    "latitude": 33.59633,
-    "longitude": -118.36133,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T11:34:04.310000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-169db817203e",
-    "type": "earthquake",
-    "title": "M2.5 earthquake — 15 km E of Kalaoa, Hawaii",
-    "description": "M 2.5 - 15 km E of Kalaoa, Hawaii",
-    "latitude": 19.7163,
-    "longitude": -155.8372,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T12:16:53.573000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79z",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-1f61ae63e7d4",
-    "type": "earthquake",
-    "title": "M2.5 earthquake — 14 km SW of Hope, Alaska",
-    "description": "M 2.5 - 14 km SW of Hope, Alaska",
-    "latitude": 60.82,
-    "longitude": -149.825,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T12:30:03.042000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbcsgr",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-4e6cd1878bcf",
-    "type": "earthquake",
-    "title": "M2.6 earthquake — 68 km ENE of Yakutat, Alaska",
-    "description": "M 2.6 - 68 km ENE of Yakutat, Alaska",
-    "latitude": 59.844,
-    "longitude": -138.665,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T13:12:52.879000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbednj",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-6453f892184a",
-    "type": "earthquake",
-    "title": "M4.5 earthquake — 45 km S of Jurm, Afghanistan",
-    "description": "M 4.5 - 45 km S of Jurm, Afghanistan",
-    "latitude": 36.46,
-    "longitude": 70.8944,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T14:13:58.751000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-d7a6c55e8bbb",
-    "type": "earthquake",
-    "title": "M4.2 earthquake — 61 km WNW of La Ligua, Chile",
-    "description": "M 4.2 - 61 km WNW of La Ligua, Chile",
-    "latitude": -32.2451,
-    "longitude": -71.8391,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T14:38:21.762000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-1dd82aef3daf",
-    "type": "earthquake",
-    "title": "M4.3 earthquake — 132 km N of Lae, Papua New Guinea",
-    "description": "M 4.3 - 132 km N of Lae, Papua New Guinea",
-    "latitude": -5.5269,
-    "longitude": 147.0957,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T14:39:20.993000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-29572abde1ac",
-    "type": "earthquake",
-    "title": "M4.9 earthquake — 294 km E of Levuka, Fiji",
-    "description": "M 4.9 - 294 km E of Levuka, Fiji",
-    "latitude": -18.1089,
-    "longitude": -177.9005,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T14:43:33.467000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-4a93aa169e59",
-    "type": "earthquake",
-    "title": "M2.7 earthquake — 57 km S of Whites City, New Mexico",
-    "description": "M 2.7 - 57 km S of Whites City, New Mexico",
-    "latitude": 31.6598,
-    "longitude": -104.4024,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T15:19:09.282000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-4bb0d82d8855",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Arkansas... Cache River Near Patterson affecting Woodruff and Jackson Counties. For the Cache River...including Patterson...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Cache River near Patterson. * WHEN...Until Thursday evening. * IMPACTS...At 9.0 feet, Low swampy timberland along the river begins to flood. Flood gates should be closed and equipment moved out of the low grounds along the river and tributaries. * ADDITIONAL DETAILS... - At 7:15 PM CST Friday the stage was 9.6 feet. - Bankfull stage is 9.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM CST Friday was 9.6 feet. - Forecast...The river is expected to remain nearly steady at 9.6 feet through Saturday evening. It will then fall below flood stage early Wednesday afternoon. - Flood stage is 9.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 35.21142857142858,
-    "longitude": -91.24142857142859,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-19T15:46:40.999942+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.beed07172287cc30b3e308fb6bfbdaa9e93c707a.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-d4137a3cf052",
-    "type": "earthquake",
-    "title": "M2.5 earthquake — 52 km E of Pedro Bay, Alaska",
-    "description": "M 2.5 - 52 km E of Pedro Bay, Alaska",
-    "latitude": 59.78,
-    "longitude": -153.165,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T15:56:20.596000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbjomx",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-2223d51b61fa",
-    "type": "humanitarian",
-    "title": "Green forest fire notification in South Sudan",
-    "description": "On 19/12/2026, a forest fire started in South Sudan, until 19/12/2026.",
-    "latitude": 6.0300142813695174,
-    "longitude": 28.33371110740995,
-    "priority": "high",
-    "threat_level": "MEDIUM",
-    "confidence": 95,
-    "timestamp": "2026-12-19T16:00:26+00:00",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034642",
-    "classification": "disaster_alert",
-    "source": [
-      "GDACS"
-    ]
-  },
-  {
-    "event_id": "SG-1b8b680926be",
-    "type": "humanitarian",
-    "title": "Green forest fire notification in Australia",
-    "description": "On 19/12/2026, a forest fire started in Australia, until 19/12/2026.",
-    "latitude": -29.734188027397064,
-    "longitude": 126.14535386856333,
-    "priority": "high",
-    "threat_level": "MEDIUM",
-    "confidence": 95,
-    "timestamp": "2026-12-19T16:00:43+00:00",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034640",
-    "classification": "disaster_alert",
-    "source": [
-      "GDACS"
-    ]
-  },
-  {
-    "event_id": "SG-ac5bd7365b3e",
-    "type": "earthquake",
-    "title": "M3.93 earthquake — 7 km SSE of Parkfield, CA",
-    "description": "M 3.9 - 7 km SSE of Parkfield, CA",
-    "latitude": 35.8408317565918,
-    "longitude": -120.391502380371,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T16:23:17.540000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-8f9e76974fd9",
-    "type": "earthquake",
-    "title": "M4.4 earthquake — 271 km ESE of Attu Station, Alaska",
-    "description": "M 4.4 - 271 km ESE of Attu Station, Alaska",
-    "latitude": 51.6404,
-    "longitude": 176.6493,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T17:08:49.681000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
-    "event_id": "SG-3b712618add1",
-    "type": "earthquake",
-    "title": "M2.6 earthquake — 8 km WSW of Manhattan Beach, CA",
-    "description": "M 2.6 - 8 km WSW of Manhattan Beach, CA",
-    "latitude": 33.8465,
-    "longitude": -118.48867,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-19T17:31:46.660000+00:00",
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392",
-    "classification": "seismic_event",
-    "source": [
-      "USGS Earthquake Hazards Program"
-    ]
-  },
-  {
     "event_id": "SG-959dc8207bc4",
     "type": "earthquake",
     "title": "M4.5 earthquake — Kermadec Islands, New Zealand",
@@ -1226,23 +903,6 @@
     ]
   },
   {
-    "event_id": "SG-f6f8ff8916f1",
-    "type": "weather_alert",
-    "title": "Winter Weather Advisory",
-    "description": "* WHAT...Snow expected above 6500 feet. Total snow accumulations 2 to 6 inches, with locally higher amounts possible. Winds gusting as high as 50 mph. * WHERE...Mogollon Rim. * WHEN...From 2 PM Monday to 8 AM MST Tuesday. * IMPACTS...Periods of moderate to heavy snowfall will create snow-covered roads and hazardous driving conditions. The hazardous conditions will impact the Monday evening and Tuesday morning commutes. Gusty winds could bring down tree branches. Roads, and especially bridges and overpasses, will likely become slick and hazardous. * ADDITIONAL DETAILS... Forecast snowfall amounts from 2 PM MST Monday to 8 AM MST Tuesday... Forest Lakes: 2 to 4\" Doney Park: 2 to 4\" Flagstaff: 4 to 6\" Munds Park: 4 to 6\" Pine-Strawberry: Trace to 1\" Williams: 2 to 4\" Heber-Overgaard: Trace to 1\" Kachina Village: 4 to 6\" For the latest snowfall forecast and additional information, go to weather.gov/fgz/winterweather.",
-    "latitude": 35.8617,
-    "longitude": 104.1954,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-20T17:47:56.076071+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b345293ec5f856f6ed35c8ec4ed274947c85d780.002.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-59b9bed51b68",
     "type": "weather_alert",
     "title": "High Wind Watch",
@@ -2021,23 +1681,6 @@
     ]
   },
   {
-    "event_id": "SG-48c97c5db4ac",
-    "type": "weather_alert",
-    "title": "Winter Weather Advisory",
-    "description": "* WHAT...Snow is expected to develop from west to east by late afternoon or early evening Monday, decreasing by early Tuesday morning. Total snow accumulations generally up to 3 inches, though higher amounts will be possible in heavier snow bands. Winds gusting as high as 45 mph through Monday evening, decreasing by late Monday night. * WHERE...Mogollon Rim. * WHEN...From 2 PM Monday to 8 AM MST Tuesday. * IMPACTS...Even light snowfall amounts can create hazardous driving conditions due to slippery, snow-covered roads. The hazardous conditions will impact the Monday evening and Tuesday morning commutes. Gusty winds could bring down tree branches. Roads, and especially bridges and overpasses, will likely become slick and hazardous. * ADDITIONAL DETAILS... Forecast snowfall amounts from 2 PM MST Monday to 8 AM MST Tuesday... Forest Lakes: 1 to 3\" Doney Park: 1 to 2\" Flagstaff: 1 to 3\" Munds Park: 1 to 2\" Pine-Strawberry: Trace to 1\" Williams: 1 to 2\" Heber-Overgaard: Trace to 1\" Kachina Village: 1 to 2\" For the latest snowfall forecast and additional information, go to weather.gov/fgz/winterweather.",
-    "latitude": 35.8617,
-    "longitude": 104.1954,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-21T15:58:44.535227+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b0f9382e59976d7849553f5d314e08f3a0812be9.003.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-e5f142485146",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -2396,23 +2039,6 @@
     ]
   },
   {
-    "event_id": "SG-a2b0baecb8bb",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Georgia... Satilla River At Atkinson affecting Brantley County. Additional information is available at https://water.weather.gov/wfo/JAX The next statement will be issued Tuesday morning at 830 AM EST. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Satilla River at Atkinson. * WHEN...Until further notice. * IMPACTS...At 13.0 feet, Warners Landing, Louis Landing and secondary roads around KOA campgrounds begin to flood. At 14.0 feet, River Rock Road begins to experience flooding across the road. * ADDITIONAL DETAILS... - At 7:45 AM EST Monday the stage was 14.1 feet. - Forecast...The river is expected to rise to a crest of 14.7 feet tomorrow evening. - Flood stage is 13.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 31.227999999999998,
-    "longitude": -81.864,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-21T22:55:55.578370+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c3e154034b0173e497f16942773e6f747f3a35e.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-3c4a8fbd155c",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -2546,23 +2172,6 @@
     ]
   },
   {
-    "event_id": "SG-d0122aad4097",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "* WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Santee River near Jamestown. * WHEN...Until further notice. * IMPACTS...At 12.0 feet, several dirt logging roads are impassable. * ADDITIONAL DETAILS... - At 730 AM EST Monday, the stage was 12.7 feet. - Forecast...The river is expected to hold around 12.7 feet today, then begin a very slow fall on Tuesday. - Flood stage is 10.0 feet.",
-    "latitude": 33.347142857142856,
-    "longitude": -79.72,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T03:44:19.206448+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b05e30618d1ce073b4120b7f15930b43d4a68384.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-c8815ee5c791",
     "type": "earthquake",
     "title": "M4.7 earthquake — 56 km ESE of Neiafu, Tonga",
@@ -2574,6 +2183,23 @@
     "confidence": 100,
     "timestamp": "2026-12-22T03:46:50.062000+00:00",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-54cce2f569d5",
+    "type": "earthquake",
+    "title": "M3.4 earthquake — 36 km SSE of La Tirana, Chile",
+    "description": "M 3.4 - 36 km SSE of La Tirana, Chile",
+    "latitude": -20.6323,
+    "longitude": -69.5121,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T04:39:42.814000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6",
     "classification": "seismic_event",
     "source": [
       "USGS Earthquake Hazards Program"
@@ -2594,6 +2220,23 @@
     "classification": "seismic_event",
     "source": [
       "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-c25fd23068fa",
+    "type": "tropical_cyclone",
+    "title": "Tropical Cyclone 08P",
+    "description": "Severe Storms",
+    "latitude": -10.3,
+    "longitude": -147.0,
+    "priority": "high",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T06:00:00+00:00",
+    "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+    "classification": "eonet_tropical_cyclone",
+    "source": [
+      "NASA EONET"
     ]
   },
   {
@@ -2645,6 +2288,23 @@
     "classification": "disaster_alert",
     "source": [
       "GDACS"
+    ]
+  },
+  {
+    "event_id": "SG-9a97f13945f7",
+    "type": "earthquake",
+    "title": "M3.9 earthquake — 83 km NNW of Arthurs Point, New Zealand",
+    "description": "M 3.9 - 83 km NNW of Arthurs Point, New Zealand",
+    "latitude": -44.2958,
+    "longitude": 168.2416,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T09:13:13.443000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v5",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
     ]
   },
   {
@@ -2716,57 +2376,6 @@
     ]
   },
   {
-    "event_id": "SG-cd9ef8011109",
-    "type": "weather_alert",
-    "title": "Winter Weather Advisory",
-    "description": "* WHAT...Rain and snow showers developing this afternoon, becoming all snow by early evening. Periods of snow tonight, tapering off during the early morning hours on Tuesday. Southwest wind gusts to 30 mph this evening may cause some blowing and drifting snow. * WHERE...Mogollon Rim. * WHEN...From 2 PM this afternoon to 8 AM MST Tuesday. * IMPACTS...Even light snowfall amounts can create hazardous driving conditions due to slippery, snow-covered roads. * ADDITIONAL DETAILS... Forecast snowfall amounts from 2 PM MST Today to 8 AM MST Tuesday... Forest Lakes: 2 to 4\" Doney Park: 1 to 2\" Flagstaff: 1 to 2\" Munds Park: 2 to 4\" Pine-Strawberry: Trace to 1\" Williams: 2 to 4\" Heber-Overgaard: Trace to 1\" Kachina Village: 1 to 2\" For the latest snowfall forecast and additional information, go to weather.gov/fgz/winterweather.",
-    "latitude": 35.8617,
-    "longitude": 104.1954,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9d179d6393bbe846c327c7232f5c7a549e6931c.002.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-c7e36beb0dc1",
-    "type": "weather_alert",
-    "title": "Flood Advisory",
-    "description": "* WHAT...Coastal Flooding from abnormally high tides. * WHERE...Low-lying areas near sea-level in Solano, Yolo, Sacramento, and San Joaquin Counties, including shorelines along the San Pablo Bay, Carquinez Strait, Suisun Bay, as well as waterways and islands within the Sacramento-San Joaquin River Delta. * WHEN...Until 930 PM PST Thursday. * IMPACTS...Flooding of low-lying areas including parks, lots, roads, marshes, and vulnerable islands. Erosion along levees is possible. * ADDITIONAL DETAILS... - At 938 AM PST, NWS meteorologists have determined that abnormally high tides will result in Coastal Flooding. - The highest tides each day are forecast as follows (all times local). MHHW is Mean Higher High Water, or the average highest daily tide; MLLW is Mean Lower Low Water, or the average lowest daily tide. * Port Chicago: +1.9 ft MHHW (6.8 ft MLLW) at 10:20 AM Mon 12/21, +2.2 ft MHHW (7.1 ft MLLW) at 11:07 AM Tue 12/22, +2.3 ft MHHW (7.2 ft MLLW) at 11:58 AM Wed 12/23, and +2.3 ft MHHW (7.2 ft MLLW) at 12:51 PM Thu 12/24. * West Sacramento: +1.9 ft MHHW (6.3 ft MLLW) at 1:32 PM Mon 12/21, +2.0 ft MHHW (6.4 ft MLLW) at 2:22 PM Tue 12/22, +2.1 ft MHHW (6.5 ft MLLW) at 3:13 PM Wed 12/23, and +2.1 ft MHHW (6.4 ft MLLW) at 4:06 PM Thu 12/24. * Rio Vista (Datum NAVD88): +7.5 ft at 12:00 PM Mon 12/21, +7.4 ft at 1:00 PM Tue 12/22, +7.4 ft at 2:00 PM Wed 12/23, and +7.0 ft at 3:00 PM Thu 12/24. - These predictions include up to +1.2 feet of storm surge that will enhance the astronomical tide and flooding threat. Timing of high tide may vary by several hours throughout the San Francisco Bay and Delta. - Real-time water levels and latest forecasts are available at: * Port Chicago: https://tidesandcurrents.noaa.gov/noaatidepre dictions.html?id=9415144 * West Sacramento: https://tidesandcurrents.noaa.gov/noaatide predictions.html?id=9416131 * Rio Vista: https://water.noaa.gov/gauges/RVBC1",
-    "latitude": 38.095238095238095,
-    "longitude": -121.84857142857143,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9faa2b3320863baa271dc0b7ebae328b7760e6b.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-2ddbe7dd64b6",
-    "type": "weather_alert",
-    "title": "Flood Advisory",
-    "description": "...The Flood Advisory continues for the following rivers in New Mexico... Rio Chama Below Chamita affecting Rio Arriba County. * WHAT...Flooding caused by upstream dam release continues. * WHERE...Rio Chama below Chamita. * WHEN...Until further notice. * IMPACTS...At 5.5 feet, the Rio Chama is bankfull. Properties immediately adjacent to the river upstream of the bridge on SR-74 and especially near the junction with the Rio Ojo Caliente may see water encroach onto low lying areas. * ADDITIONAL DETAILS... - At 9:00 AM MST Monday the stage was 5.5 feet. - Bankfull stage is 5.5 feet. - Forecast...The river is expected to remain steady below flood stage at 5.5 feet. - Action stage is 5.5 feet. - Flood stage is 6.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 36.07,
-    "longitude": -106.11600000000001,
-    "priority": "medium",
-    "threat_level": "MEDIUM",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1a9bb469498302d21fd42d4a7f2a868fc5ef74b.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-b301bb84a701",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -2801,74 +2410,6 @@
     ]
   },
   {
-    "event_id": "SG-6efc379d8fa4",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The National Weather Service in Mobile has issued a Flood Warning for the following rivers in Florida... Shoal River Near Crestview affecting Okaloosa County. For the Shoal River...including Crestview...Minor flooding is forecast. Additional information is available at www.weather.gov/mob. Click on the Rivers and Lakes menu for forecasts and observations. The next statement will be issued when updates occur. * WHAT...Minor flooding is forecast. * WHERE...Shoal River near Crestview. * WHEN...From Thursday afternoon until further notice. * IMPACTS...At 8.5 feet, Water in yards on Sowel Road. * ADDITIONAL DETAILS... - At 7:15 PM CST Monday the stage was 5.1 feet. - Forecast...The river is expected to rise above flood stage Thursday afternoon and continue rising to a crest of 8.9 feet early Friday morning. - Flood stage is 8.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 30.731428571428573,
-    "longitude": -86.54714285714284,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6d4b9f838715134176e657afb84bb804db834a78.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-7fbcb3ba3c8a",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Florida... Steinhatchee River near Steinhatchee (US 19) affecting Dixie and Taylor Counties. * WHAT...Minor flooding is occurring. * WHERE...Steinhatchee River near Steinhatchee (US 19). * WHEN...Until further notice. * IMPACTS...At 19.5 feet, Water begins to flood downstream at Steinhatchee Falls Park. Minor flooding of roads begins along River Road NE. Water will begin to encroach onto the yards of residences in the Ancient Oaks Community in Steinhatchee. * ADDITIONAL DETAILS... - At 2:00 PM EST Monday the stage was 20.1 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 2:00 PM EST Monday was 20.7 feet. - Forecast...No forecast is available for this location. - Flood stage is 19.5 feet. - Flood History...This crest compares to a previous crest of 19.7 feet on 04/11/2014. - http://www.weather.gov/safety/flood",
-    "latitude": 29.740000000000002,
-    "longitude": -83.34857142857143,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.95ecaf03700cbb0e7657a982773ad9f6ba2699e6.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-468b70d274c6",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Arkansas... Cache River Near Patterson affecting Jackson and Woodruff Counties. For the Cache River...including Patterson...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Cache River near Patterson. * WHEN...Until Thursday morning. * IMPACTS...At 9.0 feet, Low swampy timberland along the river begins to flood. Flood gates should be closed and equipment moved out of the low grounds along the river and tributaries. * ADDITIONAL DETAILS... - At 7:15 PM CST Monday the stage was 9.3 feet. - Bankfull stage is 9.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM CST Monday was 9.4 feet. - Forecast...The river is expected to fall below flood stage early Wednesday morning and continue falling to 7.6 feet Saturday evening. - Flood stage is 9.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 35.21142857142858,
-    "longitude": -91.24142857142859,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e27bcf49cbf1a4f522744274a1eb0851ad4850ad.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-374472c6d2c5",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Astor affecting Lake and Volusia Counties. .Water levels on the St Johns River at Astor will continue a very slow decline as past upstream heavy rainfall drains through the basin. It will be weeks to months before levels drop below flood stage. Downstream wind and tidal effects, and any additional rainfall near or upstream of Astor, could slow the rate of decline or produce additional rises. For the St. Johns River...including Astor...Major flooding is forecast. * WHAT...Major flooding is occurring and major to moderate flooding is forecast. * WHERE...St Johns River near Astor. * WHEN...Until further notice. * IMPACTS...At 4.0 feet, Major flooding occurs with water entering many structures on canals and along the river. Long duration flooding will occur, with levels taking weeks to months to return below flood stage. Water rescues will be necessary. River Road becomes inaccessible, with 1 to 2 feet water depth in numerous homes on Wildhog, Possum, and Bonnet roads. Roads along Blue Creek are inaccessible with major flooding of homes on Otter, Branch and Chestnut roads. Camp South Moon Road and Juno Trail are inaccessible. * ADDITIONAL DETAILS... - At 7:30 PM EST Monday the stage was 4.1 feet. - Bankfull stage is 2.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:30 PM EST Monday was 4.2 feet. - Forecast...The river is excepted to continue a very slow decline, and drop below 4 feet into Moderate Flood Stage in the first part of next week. - Flood stage is 2.3 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 29.186,
-    "longitude": -81.536,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c16afdebc7a8bd0cc1d4c76d1f560ca5ee63f842.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
     "event_id": "SG-c3ad555697ea",
     "type": "weather_alert",
     "title": "Flood Warning",
@@ -2880,23 +2421,6 @@
     "confidence": 100,
     "timestamp": "2026-12-22T10:51:40.500091+00:00",
     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb9cc98ca3b789ec0798c146c73663bcce5a35ad.001.1",
-    "classification": "severe_weather_alert",
-    "source": [
-      "National Weather Service"
-    ]
-  },
-  {
-    "event_id": "SG-c2039922a8fa",
-    "type": "weather_alert",
-    "title": "Flood Warning",
-    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Above Lake Harney affecting Seminole County. .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage, and will continue a very slow decline as past heavy rainfall drains through the basin. It will be weeks to months before levels drop below flood stage. Any additional rainfall could slow the decline or produce additional rises. For the St. Johns River...including Above Lake Harney...Major flooding is forecast. * WHAT...Major flooding is occurring and major flooding is forecast. * WHERE...St Johns River near Above Lake Harney. * WHEN...Until further notice. * IMPACTS...At 10.8 feet, Water covers State Road 46 and it may become impassable near Jungle Road and Prevatt Road. Standing water on secondary roads near the river deepens to more than three feet in some areas. Flooding becomes more significant to structures and marinas from above Lake Harney to the Lake Jesup area. * ADDITIONAL DETAILS... - At 7:30 PM EST Monday the stage was 11.2 feet. - Bankfull stage is 6.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:30 PM EST Monday was 11.3 feet. - Forecast...The river is expected to slowly decline to around 10.8 feet in the first part of next week, while remaining in Major Flood Stage. - Flood stage is 8.0 feet. - http://www.weather.gov/safety/flood",
-    "latitude": 28.692,
-    "longitude": -81.10600000000001,
-    "priority": "high",
-    "threat_level": "HIGH",
-    "confidence": 100,
-    "timestamp": "2026-12-22T10:51:40.500091+00:00",
-    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50bba87cd2f7ced5442d11691c52a63583e53ef6.001.1",
     "classification": "severe_weather_alert",
     "source": [
       "National Weather Service"
@@ -2948,6 +2472,489 @@
     "confidence": 100,
     "timestamp": "2026-12-22T10:51:40.500091+00:00",
     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5763e1283e930c1b28c4638b4ef09e3ea17298c3.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-e6e1ff97b3e6",
+    "type": "earthquake",
+    "title": "M4.5 earthquake — 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+    "description": "M 4.5 - 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+    "latitude": 55.5117,
+    "longitude": 165.4691,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T11:33:18.465000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-1f5ad6026d2d",
+    "type": "earthquake",
+    "title": "M4.4 earthquake — 130 km NNE of Ruteng, Indonesia",
+    "description": "M 4.4 - 130 km NNE of Ruteng, Indonesia",
+    "latitude": -7.5189,
+    "longitude": 120.9106,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T12:48:21.255000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vv",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-3e226bf1c2d0",
+    "type": "europe_security",
+    "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+    "description": "POLITICO Europe Defence reported: The use of the FP-7 is a positive sign for Europe's Freyja missile shield program, which relies on the Ukrainian-made interceptor.",
+    "latitude": 49.0,
+    "longitude": 31.4,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 55,
+    "timestamp": "2026-12-22T12:52:38+00:00",
+    "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says",
+    "classification": "missile_activity",
+    "source": [
+      "POLITICO Europe Defence"
+    ],
+    "status": "single_source",
+    "source_type": "media",
+    "source_perspective": "european_media",
+    "actor_reporting": "UNKNOWN",
+    "actor_subject": "RUSSIA",
+    "source_count": 1,
+    "independent_source_count": 1,
+    "event_cluster_id": "EU-e13d43ee7ace",
+    "location_precision": "country",
+    "europe_layers": [
+      "missile_activity",
+      "missile_drone",
+      "russian_activity",
+      "ukraine_war"
+    ]
+  },
+  {
+    "event_id": "SG-68405522712d",
+    "type": "earthquake",
+    "title": "M3.35 earthquake — 28 km WNW of Ferndale, CA",
+    "description": "M 3.4 - 28 km WNW of Ferndale, CA",
+    "latitude": 40.6935005187988,
+    "longitude": -124.558334350586,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T12:58:27.010000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482006",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-52c9eab92e3e",
+    "type": "europe_security",
+    "title": "Brussels completes €45B payout to cash-strapped Ukraine",
+    "description": "POLITICO Europe Defence reported: EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
+    "latitude": 49.0,
+    "longitude": 31.4,
+    "priority": "medium",
+    "threat_level": "LOW",
+    "confidence": 55,
+    "timestamp": "2026-12-22T13:03:41+00:00",
+    "url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine",
+    "classification": "military_statement",
+    "source": [
+      "POLITICO Europe Defence"
+    ],
+    "status": "single_source",
+    "source_type": "media",
+    "source_perspective": "european_media",
+    "actor_reporting": "UNKNOWN",
+    "actor_subject": "UKRAINE",
+    "source_count": 1,
+    "independent_source_count": 1,
+    "event_cluster_id": "EU-628c0aeca1bb",
+    "location_precision": "country",
+    "europe_layers": [
+      "military_statement",
+      "ukraine_war"
+    ]
+  },
+  {
+    "event_id": "SG-039be4802f9b",
+    "type": "earthquake",
+    "title": "M4.1 earthquake — 68 km WNW of Happy Valley, Alaska",
+    "description": "M 4.1 - 68 km WNW of Happy Valley, Alaska",
+    "latitude": 60.108,
+    "longitude": -152.927,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T14:26:53.778000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgurkd",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-d2b6a4c15546",
+    "type": "earthquake",
+    "title": "M4.5 earthquake — 46 km SW of Kandrian, Papua New Guinea",
+    "description": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea",
+    "latitude": -6.5535,
+    "longitude": 149.3026,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T15:00:29.682000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-9c8f7599b817",
+    "type": "earthquake",
+    "title": "M3 earthquake — 165 km SE of Perryville, Alaska",
+    "description": "M 3.0 - 165 km SE of Perryville, Alaska",
+    "latitude": 54.807,
+    "longitude": -157.387,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T15:08:05.723000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgwbbz",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-836c5154bb85",
+    "type": "earthquake",
+    "title": "M4.8 earthquake — 2 km WNW of Agrón, Spain",
+    "description": "M 4.8 - 2 km WNW of Agrón, Spain",
+    "latitude": 37.0406,
+    "longitude": -3.8537,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T16:32:35.699000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-8ad18309cb1a",
+    "type": "earthquake",
+    "title": "M4.6 earthquake — Carlsberg Ridge",
+    "description": "M 4.6 - Carlsberg Ridge",
+    "latitude": -1.3491,
+    "longitude": 67.6018,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T16:37:59.594000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+    "classification": "seismic_event",
+    "source": [
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "event_id": "SG-996669e9662a",
+    "type": "europe_security",
+    "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+    "description": "POLITICO Europe Defence reported: Sharp criticism greets a suggestion from Donald Trump's envoy that American security guarantees for Ukraine depend on a wider deal with Vladimir Putin.",
+    "latitude": 49.0,
+    "longitude": 31.4,
+    "priority": "medium",
+    "threat_level": "LOW",
+    "confidence": 55,
+    "timestamp": "2026-12-22T16:55:01+00:00",
+    "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine",
+    "classification": "military_statement",
+    "source": [
+      "POLITICO Europe Defence"
+    ],
+    "status": "single_source",
+    "source_type": "media",
+    "source_perspective": "european_media",
+    "actor_reporting": "UNKNOWN",
+    "actor_subject": "UKRAINE",
+    "source_count": 1,
+    "independent_source_count": 1,
+    "event_cluster_id": "EU-cf31caa4f84b",
+    "location_precision": "country",
+    "europe_layers": [
+      "military_statement",
+      "ukraine_war"
+    ]
+  },
+  {
+    "event_id": "SG-c7e36beb0dc1",
+    "type": "weather_alert",
+    "title": "Flood Advisory",
+    "description": "* WHAT...Coastal Flooding from abnormally high tides. * WHERE...Low-lying areas near sea-level in Solano, Yolo, Sacramento, and San Joaquin Counties, including shorelines along the San Pablo Bay, Carquinez Strait, Suisun Bay, as well as waterways and islands within the Sacramento-San Joaquin River Delta. * WHEN...Until 930 PM PST Thursday. * IMPACTS...Flooding of low-lying areas including parks, lots, roads, marshes, and vulnerable islands. Erosion along levees is possible. * ADDITIONAL DETAILS... - At 938 AM PST, NWS meteorologists have determined that abnormally high tides will result in Coastal Flooding. - The highest tides each day are forecast as follows (all times local). MHHW is Mean Higher High Water, or the average highest daily tide; MLLW is Mean Lower Low Water, or the average lowest daily tide. * Port Chicago: +1.9 ft MHHW (6.8 ft MLLW) at 10:20 AM Mon 12/21, +2.2 ft MHHW (7.1 ft MLLW) at 11:07 AM Tue 12/22, +2.3 ft MHHW (7.2 ft MLLW) at 11:58 AM Wed 12/23, and +2.3 ft MHHW (7.2 ft MLLW) at 12:51 PM Thu 12/24. * West Sacramento: +1.9 ft MHHW (6.3 ft MLLW) at 1:32 PM Mon 12/21, +2.0 ft MHHW (6.4 ft MLLW) at 2:22 PM Tue 12/22, +2.1 ft MHHW (6.5 ft MLLW) at 3:13 PM Wed 12/23, and +2.1 ft MHHW (6.4 ft MLLW) at 4:06 PM Thu 12/24. * Rio Vista (Datum NAVD88): +7.5 ft at 12:00 PM Mon 12/21, +7.4 ft at 1:00 PM Tue 12/22, +7.4 ft at 2:00 PM Wed 12/23, and +7.0 ft at 3:00 PM Thu 12/24. - These predictions include up to +1.2 feet of storm surge that will enhance the astronomical tide and flooding threat. Timing of high tide may vary by several hours throughout the San Francisco Bay and Delta. - Real-time water levels and latest forecasts are available at: * Port Chicago: https://tidesandcurrents.noaa.gov/noaatidepre dictions.html?id=9415144 * West Sacramento: https://tidesandcurrents.noaa.gov/noaatide predictions.html?id=9416131 * Rio Vista: https://water.noaa.gov/gauges/RVBC1",
+    "latitude": 38.095238095238095,
+    "longitude": -121.84857142857143,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9faa2b3320863baa271dc0b7ebae328b7760e6b.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-468b70d274c6",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Arkansas... Cache River Near Patterson affecting Jackson and Woodruff Counties. For the Cache River...including Patterson...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Cache River near Patterson. * WHEN...Until Thursday morning. * IMPACTS...At 9.0 feet, Low swampy timberland along the river begins to flood. Flood gates should be closed and equipment moved out of the low grounds along the river and tributaries. * ADDITIONAL DETAILS... - At 7:15 PM CST Monday the stage was 9.3 feet. - Bankfull stage is 9.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 7:15 PM CST Monday was 9.4 feet. - Forecast...The river is expected to fall below flood stage early Wednesday morning and continue falling to 7.6 feet Saturday evening. - Flood stage is 9.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 35.21142857142858,
+    "longitude": -91.24142857142859,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e27bcf49cbf1a4f522744274a1eb0851ad4850ad.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-20b692690617",
+    "type": "weather_alert",
+    "title": "Marine Weather Statement",
+    "description": "The areas affected include... Straits of Florida from Craig Key to Halfmoon Shoal out 60 nm... At 1250 PM EST, Doppler radar indicated a a strong thunderstorm, capable of producing wind gusts near 30 knots. This thunderstorm was located near Vandenberg. The thunderstorm was nearly stationary. The strong thunderstorm will remain over mainly open waters.",
+    "latitude": 24.314,
+    "longitude": -81.208,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7acf56ba0a542cef3e0a86ebd6401b786a58340.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-4df87001cec2",
+    "type": "weather_alert",
+    "title": "Special Weather Statement",
+    "description": "At 1039 AM MST, Doppler radar was tracking snow showers along a line from 6 miles north of Chesterfield Reservoir to 6 miles northeast of McCammon, moving southeast at 25 mph. This line could produce around an inch of snow impacting area roadways through early afternoon. Locations impacted include... Pocatello, Chesterfield Reservoir, Chubbuck, Inkom, Fort Hall Putnam Lodge, Fort Hall Mount Putnam, Portneuf Gap, Fort Hall Townsite, Fort Hall Eagle Lodge, Fort Hall Buffalo Lodge and Pocatello Airport.",
+    "latitude": 42.91857142857143,
+    "longitude": -112.34285714285714,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c74d29a55aeab899a647cf643db0d494136947b.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-087919399260",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... Steinhatchee River near Steinhatchee (US 19) affecting Dixie and Taylor Counties. * WHAT...Minor flooding is occurring. * WHERE...Steinhatchee River near Steinhatchee (US 19). * WHEN...Until further notice. * IMPACTS...At 19.5 feet, Water begins to flood downstream at Steinhatchee Falls Park. Minor flooding of roads begins along River Road NE. Water will begin to encroach onto the yards of residences in the Ancient Oaks Community in Steinhatchee. * ADDITIONAL DETAILS... - At 12:00 PM EST Tuesday the stage was near 19.5 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 2:00 PM EST Monday was 20.7 feet. - Forecast...No forecast is available for this location. - Flood stage is 19.5 feet. - Flood History...This crest compares to a previous crest of 19.7 feet on 04/11/2014. - http://www.weather.gov/safety/flood",
+    "latitude": 29.740000000000002,
+    "longitude": -83.34857142857143,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e91c95f9f2f58aa6f7551033208f8b132642d87.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-50745d51293e",
+    "type": "weather_alert",
+    "title": "Flood Advisory",
+    "description": "...The Flood Advisory continues for the following rivers in New Mexico... Rio Chama Below Chamita affecting Rio Arriba County. * WHAT...Flooding caused by upstream dam release continues. * WHERE...Rio Chama below Chamita. * WHEN...Until further notice. * IMPACTS...At 5.5 feet, the Rio Chama is bankfull. Properties immediately adjacent to the river upstream of the bridge on SR-74 and especially near the junction with the Rio Ojo Caliente may see water encroach onto low lying areas. * ADDITIONAL DETAILS... - At 9:00 AM MST Tuesday the stage was 5.5 feet. - Bankfull stage is 5.5 feet. - Forecast...The river is expected to remain steady below flood stage at 5.5 feet. - Action stage is 5.5 feet. - Flood stage is 6.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 36.07,
+    "longitude": -106.11600000000001,
+    "priority": "medium",
+    "threat_level": "MEDIUM",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71553f81ecdc6a28b94804538d981f306a99e278.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-1979cbec4db7",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Deland affecting Volusia and Lake Counties. .Water levels on the St Johns River near DeLand remain in Major Flood Stage, and will continue a slow decline as past upstream past heavy rainfall drains through the basin. It will be weeks to months before water levels drop below flood stage. Any additional rainfall could slow the decline or produce additional rises. For the St. Johns River...including Deland...Major flooding is forecast. * WHAT...Major flooding is occurring and major flooding is forecast. * WHERE...St Johns River near Deland. * WHEN...Until further notice. * IMPACTS...At 5.3 feet, Major flooding occurs to many structures and marinas along the river and in the Hontoon Island area. * ADDITIONAL DETAILS... - At 10:30 AM EST Tuesday the stage was 6.0 feet. - Bankfull stage is 3.5 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM EST Tuesday was 6.1 feet. - Forecast...The river is expected to slowly decline to around 5.7 feet in the first part of next week, while remaining in Major Flood Stage. - Flood stage is 4.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 28.982,
+    "longitude": -81.402,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1355cb0db5107cf8dff9b9de25953039b81b5315.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-211f4820e099",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... St Johns River Near Above Lake Harney affecting Seminole County. .Water levels on the St Johns River near Geneva above Lake Harney remain in Major Flood Stage, and will continue a very slow decline as past heavy rainfall drains through the basin. It will be weeks to months before levels drop below flood stage. Any additional rainfall could slow the decline or produce additional rises. For the St. Johns River...including Above Lake Harney...Major flooding is forecast. * WHAT...Major flooding is occurring and major flooding is forecast. * WHERE...St Johns River near Above Lake Harney. * WHEN...Until further notice. * IMPACTS...At 10.8 feet, Water covers State Road 46 and it may become impassable near Jungle Road and Prevatt Road. Standing water on secondary roads near the river deepens to more than three feet in some areas. Flooding becomes more significant to structures and marinas from above Lake Harney to the Lake Jesup area. * ADDITIONAL DETAILS... - At 10:30 AM EST Tuesday the stage was 11.2 feet. - Bankfull stage is 6.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 10:30 AM EST Tuesday was 11.2 feet. - Forecast...The river is expected to slowly decline to around 10.8 feet in the first part of next week, while remaining in Major Flood Stage. - Flood stage is 8.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 28.692,
+    "longitude": -81.10600000000001,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0b5e37cbb2d3a5aa6fc979a1b037307871d5ee2.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-9a20eb471f58",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following river in Florida... Shoal River Near Crestview affecting Okaloosa County. For the Shoal River...including Crestview...Minor flooding is forecast. Additional information is available at www.weather.gov/mob. Click on the Rivers and Lakes menu for forecasts and observations. The next statement will be issued when updates occur. * WHAT...Minor flooding is forecast. * WHERE...Shoal River near Crestview. * WHEN...From Thursday morning to Saturday evening. * IMPACTS...At 10.0 feet, Some flooding of trailers north of the Okaloosa Correctional Institute. Water surrounds home on Sowel Road. * ADDITIONAL DETAILS... - At 9:15 AM CST Tuesday the stage was 5.0 feet. - Forecast...The river is expected to rise above flood stage late Thursday morning to a crest of 9.6 feet early Friday afternoon. It will then fall below flood stage early Saturday afternoon. - Flood stage is 8.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 30.731428571428573,
+    "longitude": -86.54714285714284,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54c55d6453185bf21e82229f097e92614ee6ff6c.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-969393132cc9",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... Georgia... St Mary's River At Macclenny affecting Nassau, Baker and Charlton Counties. Additional information is available at https://water.weather.gov/wfo/JAX The next statement will be issued this evening at 700 PM EST. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...St Mary's River at Macclenny. * WHEN...Until this evening. * IMPACTS...At 12.0 feet, Minor flooding of low lying areas and timber lands including some properties along St. Mary's River Bluff Road and the Cypress Landing Resort on the Georgia side. At 14.0 feet, Flooding of bottomlands along the river and some lower access roads including the lower half of St. Mary's River Bluff Road which cuts off 15 to 20 homes on the Georgia side. * ADDITIONAL DETAILS... - At 10:45 AM EST Tuesday the stage was 12.3 feet. - Forecast...The river is expected to fall below flood stage this evening and continue falling to 11.7 feet Friday morning. - Flood stage is 12.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 30.447142857142858,
+    "longitude": -82.10571428571428,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c476773d5682adde9d8598e3940767933ef49bc2.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-8f8706d794c3",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... Santa Fe River Near O'Leno State Park affecting Alachua and Columbia Counties. Additional information is available at https://water.weather.gov/wfo/JAX The next statement will be issued Wednesday afternoon at 100 PM EST. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Santa Fe River near O'Leno State Park. * WHEN...Until Wednesday afternoon. * IMPACTS...At 41.0 feet, Swimming becomes dangerous in the river in the park area. At 42.0 feet, Boat ramp at the end of Bible Camp Road begins to flood. At 43.0 feet, Access to river gage becomes limited as the Bible Camp Road boat ramp becomes flooded and the last half mile of Bible Camp Road begins to flood in Columbia County. Overland flooding begins past the Santa Fe River sink in the park and will cut-off access road to south end of the park. At 45.0 feet, Numerous walking trails in O'leno State Park are flooded on the Alachua County side of the river. Flooding begins to affect local roads north of Buzzard Roost Prairie in Columbia County. * ADDITIONAL DETAILS... - At 10:15 AM EST Tuesday the stage was 44.0 feet. - Forecast...The river is expected to fall below flood stage early tomorrow afternoon and continue falling to 41.9 feet Sunday morning. - Flood stage is 43.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 29.90857142857143,
+    "longitude": -82.57142857142857,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d96af963042b64e414f51c1bade3d0b2b62a3c82.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-6d758883b4c9",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Georgia... Satilla River At Atkinson affecting Brantley County. Additional information is available at https://water.weather.gov/wfo/JAX The next statement will be issued Wednesday morning at 1030 AM EST. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Satilla River at Atkinson. * WHEN...Until further notice. * IMPACTS...At 13.0 feet, Warners Landing, Louis Landing and secondary roads around KOA campgrounds begin to flood. At 14.0 feet, River Rock Road begins to experience flooding across the road. * ADDITIONAL DETAILS... - At 9:45 AM EST Tuesday the stage was 14.4 feet. - Forecast...The river is expected to remain steady above flood stage at 14.4 feet. - Flood stage is 13.0 feet. - http://www.weather.gov/safety/flood",
+    "latitude": 31.227999999999998,
+    "longitude": -81.864,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0559efbc8525a29bb3ff1566a1071196ac94cc1a.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-06e9f6eef1db",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "* WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Santee River near Jamestown. * WHEN...Until further notice. * IMPACTS...At 12.0 feet, several dirt logging roads are impassable. * ADDITIONAL DETAILS... - At 830 AM EST Tuesday, the stage was 12.8 feet. - Forecast...The river is expected to fall to 11.3 feet Sunday morning. - Flood stage is 10.0 feet.",
+    "latitude": 33.347142857142856,
+    "longitude": -79.72,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d00b7871e0852f1d966da18a1a9a8502b7288f62.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-ff76be363b1c",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... Peace River At Arcadia at SR 70 affecting DeSoto County. For the Peace...including Bartow, Zolfo Springs at SR 17, Arcadia at SR 70...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Peace River at Arcadia at SR 70. * WHEN...Until Wednesday afternoon. * IMPACTS...At 12.0 feet, The Girl Scout camp floods. * ADDITIONAL DETAILS... - At 8:30 AM EST Tuesday the stage was 11.7 feet. - Bankfull stage is 10.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 8:30 AM EST Tuesday was 12.1 feet. - Forecast...The river is expected to fall below flood stage tomorrow morning and continue falling to 8.9 feet Saturday evening. - Flood stage is 11.0 feet. - Flood History...This crest compares to a previous crest of 11.7 feet on 10/15/1945. - https://www.weather.gov/safety/flood",
+    "latitude": 27.21166666666667,
+    "longitude": -81.88666666666667,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.635e296890d36e0b9ebb4cd063678b04873e09a7.001.1",
+    "classification": "severe_weather_alert",
+    "source": [
+      "National Weather Service"
+    ]
+  },
+  {
+    "event_id": "SG-d2fe6b1af0f5",
+    "type": "weather_alert",
+    "title": "Flood Warning",
+    "description": "...The Flood Warning continues for the following rivers in Florida... Myakka River At Myakka River State Park affecting Sarasota County. For the Myakka...including Myakka River State Park...Minor flooding is forecast. * WHAT...Minor flooding is occurring and minor flooding is forecast. * WHERE...Myakka River at Myakka River State Park. * WHEN...Until late tonight. * IMPACTS...At 7.0 feet, Park Nature Trail floods. Water approaching porch steps of cabins. * ADDITIONAL DETAILS... - At 9:00 AM EST Tuesday the stage was 7.1 feet. - Bankfull stage is 7.0 feet. - Recent Activity...The maximum river stage in the 24 hours ending at 9:00 AM EST Tuesday was 7.1 feet. - Forecast...The river is expected to fall below flood stage this evening and continue falling to 6.6 feet Friday morning. - Flood stage is 7.0 feet. - Flood History...This crest compares to a previous crest of 7.1 feet on 08/02/2003. - https://www.weather.gov/safety/flood",
+    "latitude": 27.226,
+    "longitude": -82.3,
+    "priority": "high",
+    "threat_level": "HIGH",
+    "confidence": 100,
+    "timestamp": "2026-12-22T17:53:30.790632+00:00",
+    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.765c2435f9f04dced5861028fd62a5f6ca270f9b.001.1",
     "classification": "severe_weather_alert",
     "source": [
       "National Weather Service"
