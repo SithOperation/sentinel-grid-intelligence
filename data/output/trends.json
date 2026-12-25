@@ -1,41 +1,38 @@
 {
-  "total_events": 2002,
+  "total_events": 1968,
   "event_types": {
-    "europe_security": 1,
-    "conflict": 30,
-    "earthquake": 113,
-    "weather_alert": 1853,
-    "humanitarian": 4,
+    "weather_alert": 1805,
+    "earthquake": 127,
+    "humanitarian": 6,
+    "conflict": 29,
     "tropical_cyclone": 1
   },
   "threat_levels": {
-    "LOW": 1,
-    "CRITICAL": 19,
-    "MEDIUM": 1459,
-    "HIGH": 523
+    "MEDIUM": 1435,
+    "HIGH": 514,
+    "CRITICAL": 19
   },
   "priority_levels": {
-    "medium": 1455,
-    "high": 535,
-    "critical": 12
+    "medium": 1428,
+    "high": 526,
+    "critical": 14
   },
   "sources": {
-    "POLITICO Europe Defence": 1,
-    "BBC World News": 22,
-    "USGS Earthquake Hazards Program": 113,
-    "National Weather Service": 1853,
-    "GDACS": 4,
+    "National Weather Service": 1805,
+    "USGS Earthquake Hazards Program": 127,
+    "GDACS": 6,
+    "BBC World News": 21,
     "UN News": 8,
     "NASA EONET": 1
   },
   "regions": {
-    "Ukraine": 13,
-    "Unknown": 132,
-    "United States": 1853,
+    "United States": 1805,
+    "Unknown": 147,
     "Israel": 1,
+    "Ukraine": 12,
     "Iran": 1,
     "Russia": 1,
     "China": 1
   },
-  "average_confidence": 99.67
+  "average_confidence": 99.69
 }
