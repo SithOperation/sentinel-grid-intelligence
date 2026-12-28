@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-28T08:09:55.598116+00:00",
+  "generated": "2026-12-28T19:04:48.162791+00:00",
   "status": "degraded",
   "degraded": true,
   "stale": false,
   "stale_after_minutes": 390,
-  "published_event_count": 1944,
+  "published_event_count": 1825,
   "freshness": {
-    "oldest_event": "2026-12-25T08:24:00.158000+00:00",
-    "newest_event": "2026-12-28T08:09:55.598116+00:00",
+    "oldest_event": "2026-12-25T19:15:47.080000+00:00",
+    "newest_event": "2026-12-28T19:04:48.162791+00:00",
     "age_minutes": 0.0
   },
   "sources": [
@@ -16,10 +16,10 @@
       "source": "conflict",
       "enabled": true,
       "status": "ok",
-      "event_count": 21,
+      "event_count": 20,
       "duration_ms": 3,
-      "checked_at": "2026-12-28T08:09:56.753455+00:00",
-      "last_success": "2026-12-28T08:09:56.753455+00:00",
+      "checked_at": "2026-12-28T19:04:49.738280+00:00",
+      "last_success": "2026-12-28T19:04:49.738280+00:00",
       "error": null
     },
     {
@@ -27,8 +27,8 @@
       "enabled": true,
       "status": "error",
       "event_count": 0,
-      "duration_ms": 807,
-      "checked_at": "2026-12-28T08:09:57.560239+00:00",
+      "duration_ms": 911,
+      "checked_at": "2026-12-28T19:04:50.649629+00:00",
       "last_success": null,
       "error": "politico_europe_defence: 403 Client Error: Forbidden for url: https://www.politico.eu/section/defense/feed/; reddit_credibledefense: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CredibleDefense/new/.rss; reddit_europe: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/europe/new/.rss; reddit_worldnews: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/worldnews/new/.rss; reddit_geopolitics: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/geopolitics/new/.rss; reddit_poland: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/poland/new/.rss; reddit_ukraine: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/ukraine/new/.rss; reddit_ukrainewarvideoreport: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/UkraineWarVideoReport/new/.rss; reddit_combatfootage: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CombatFootage/new/.rss",
       "metrics": {
@@ -44,8 +44,8 @@
       "enabled": true,
       "status": "no_data",
       "event_count": 0,
-      "duration_ms": 550,
-      "checked_at": "2026-12-28T08:09:58.110696+00:00",
+      "duration_ms": 798,
+      "checked_at": "2026-12-28T19:04:51.447941+00:00",
       "last_success": null,
       "error": null,
       "metrics": {
@@ -61,8 +61,8 @@
       "enabled": true,
       "status": "no_data",
       "event_count": 0,
-      "duration_ms": 551,
-      "checked_at": "2026-12-28T08:09:58.110930+00:00",
+      "duration_ms": 798,
+      "checked_at": "2026-12-28T19:04:51.448148+00:00",
       "last_success": null,
       "error": null,
       "metrics": {
@@ -77,36 +77,36 @@
       "source": "usgs_earthquakes",
       "enabled": true,
       "status": "ok",
-      "event_count": 43,
-      "duration_ms": 42,
-      "checked_at": "2026-12-28T08:09:58.152753+00:00",
-      "last_success": "2026-12-28T08:09:58.152753+00:00",
+      "event_count": 45,
+      "duration_ms": 49,
+      "checked_at": "2026-12-28T19:04:51.496887+00:00",
+      "last_success": "2026-12-28T19:04:51.496887+00:00",
       "error": null,
       "metrics": {
-        "records_received": 43,
-        "records_accepted": 43,
+        "records_received": 45,
+        "records_accepted": 45,
         "records_rejected": 0,
-        "response_size_bytes": 30682,
-        "provider_generated": "2026-12-28T08:09:00+00:00"
+        "response_size_bytes": 32116,
+        "provider_generated": "2026-12-28T19:04:49+00:00"
       }
     },
     {
       "source": "nws_weather_alerts",
       "enabled": true,
       "status": "ok",
-      "event_count": 697,
-      "duration_ms": 58,
-      "checked_at": "2026-12-28T08:09:58.211041+00:00",
-      "last_success": "2026-12-28T08:09:58.211041+00:00",
+      "event_count": 726,
+      "duration_ms": 602,
+      "checked_at": "2026-12-28T19:04:52.098821+00:00",
+      "last_success": "2026-12-28T19:04:52.098821+00:00",
       "error": null,
       "metrics": {
-        "records_received": 698,
-        "records_accepted": 697,
+        "records_received": 727,
+        "records_accepted": 726,
         "records_rejected": 1,
-        "missing_geometry": 624,
+        "missing_geometry": 608,
         "expired_alerts": 0,
         "test_messages": 1,
-        "response_size_bytes": 3466944
+        "response_size_bytes": 3739076
       }
     },
     {
@@ -114,9 +114,9 @@
       "enabled": true,
       "status": "ok",
       "event_count": 10,
-      "duration_ms": 2256,
-      "checked_at": "2026-12-28T08:10:00.467177+00:00",
-      "last_success": "2026-12-28T08:10:00.467177+00:00",
+      "duration_ms": 2655,
+      "checked_at": "2026-12-28T19:04:54.754319+00:00",
+      "last_success": "2026-12-28T19:04:54.754319+00:00",
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "no_data",
       "event_count": 0,
       "duration_ms": 0,
-      "checked_at": "2026-12-28T08:10:00.467389+00:00",
+      "checked_at": "2026-12-28T19:04:54.754592+00:00",
       "last_success": null,
       "error": null,
       "metrics": {
@@ -145,9 +145,9 @@
       {
         "source_id": "reddit_osint_ukraine",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -155,9 +155,9 @@
       {
         "source_id": "reddit_credible_defense",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -165,9 +165,9 @@
       {
         "source_id": "reddit_combat_footage",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -175,9 +175,9 @@
       {
         "source_id": "reddit_worldnews",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -185,9 +185,9 @@
       {
         "source_id": "reddit_ukrainian_conflict",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -195,9 +195,9 @@
       {
         "source_id": "reddit_war",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -205,9 +205,9 @@
       {
         "source_id": "reddit_geopolitics",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -215,9 +215,9 @@
       {
         "source_id": "reddit_foreign_policy",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -225,9 +225,9 @@
       {
         "source_id": "reddit_israel",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -235,9 +235,9 @@
       {
         "source_id": "reddit_israel_war",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -245,9 +245,9 @@
       {
         "source_id": "reddit_israel_palestine",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -255,9 +255,9 @@
       {
         "source_id": "reddit_iran",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -265,9 +265,9 @@
       {
         "source_id": "reddit_iranian",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -275,9 +275,9 @@
       {
         "source_id": "reddit_lebanon",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -285,9 +285,9 @@
       {
         "source_id": "reddit_syria",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -295,9 +295,9 @@
       {
         "source_id": "reddit_iraq",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -305,9 +305,9 @@
       {
         "source_id": "reddit_turkey",
         "status": "unavailable",
-        "reason": "invalid_response",
+        "reason": "rate_limited",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
@@ -317,7 +317,7 @@
         "status": "unavailable",
         "reason": "blocked",
         "last_success_at": null,
-        "last_attempt_at": "2026-12-28T08:09:55.598116+00:00",
+        "last_attempt_at": "2026-12-28T19:04:48.162791+00:00",
         "items_discovered": 0,
         "items_published": 0,
         "cache_age_seconds": null
