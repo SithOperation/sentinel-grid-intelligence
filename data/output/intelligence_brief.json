@@ -1,14 +1,8 @@
 {
   "title": "SENTINEL GRID INTELLIGENCE BRIEF",
   "global_threat_level": "CRITICAL",
-  "total_events": 1558,
+  "total_events": 1632,
   "critical_events": [
-    {
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 85
-    },
     {
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
       "type": "conflict",
@@ -226,9 +220,15 @@
       "score": 85
     },
     {
-      "title": "Blizzard Warning",
+      "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
+      "score": 90
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "type": "conflict",
+      "classification": "conflict_report",
       "score": 85
     },
     {
@@ -242,6 +242,24 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 85
+    },
+    {
+      "title": "Blizzard Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 85
+    },
+    {
+      "title": "Hurricane Force Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 100
+    },
+    {
+      "title": "Hurricane Force Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 100
     },
     {
       "title": "Flood Warning",
@@ -260,256 +278,28 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 100
+    },
+    {
+      "title": "Blizzard Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 85
+    },
+    {
+      "title": "Blizzard Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 85
+    },
+    {
+      "title": "Blizzard Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 85
     }
   ],
   "high_priority_events": [
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 75
-    },
-    {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 75
-    },
-    {
-      "title": "12 reasons to be optimistic about global health in 2027",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 65
-    },
-    {
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "type": "conflict",
-      "classification": "conflict_report",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -574,12 +364,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
     },
     {
       "title": "Flood Warning",
@@ -721,30 +505,6 @@
     },
     {
       "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -864,12 +624,6 @@
       "score": 80
     },
     {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -912,18 +666,6 @@
       "score": 80
     },
     {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -958,12 +700,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
     },
     {
       "title": "Flood Warning",
@@ -1056,12 +792,6 @@
       "score": 65
     },
     {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -1117,12 +847,6 @@
     },
     {
       "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "High Wind Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -1329,12 +1053,6 @@
       "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
       "score": 65
     },
     {
@@ -1432,18 +1150,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 80
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
     },
     {
       "title": "Flood Watch",
@@ -1644,12 +1350,6 @@
       "score": 65
     },
     {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -1836,18 +1536,6 @@
       "score": 65
     },
     {
-      "title": "Freeze Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Freeze Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -1864,12 +1552,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 80
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
     },
     {
       "title": "M6 earthquake — 50 km WNW of San Antonio de los Cobres, Argentina",
@@ -2118,12 +1800,6 @@
       "score": 65
     },
     {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -2131,12 +1807,6 @@
     },
     {
       "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -2316,24 +1986,6 @@
       "score": 65
     },
     {
-      "title": "Freeze Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
       "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -2398,30 +2050,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
     },
     {
       "title": "Flood Warning",
@@ -2500,24 +2128,6 @@
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
     },
     {
       "title": "Flood Warning",
@@ -2640,222 +2250,30 @@
       "score": 75
     },
     {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "type": "conflict",
+      "classification": "conflict_report",
+      "score": 75
+    },
+    {
       "title": "M6 earthquake — 144 km S of Boyolangu, Indonesia",
       "type": "earthquake",
       "classification": "seismic_event",
       "score": 75
     },
     {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "High Wind Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
       "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "High Wind Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -2875,300 +2293,6 @@
     },
     {
       "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3216,24 +2340,6 @@
       "score": 65
     },
     {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3252,12 +2358,6 @@
       "score": 65
     },
     {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3283,12 +2383,6 @@
     },
     {
       "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3402,30 +2496,6 @@
       "score": 65
     },
     {
-      "title": "Special Marine Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 75
-    },
-    {
-      "title": "Special Marine Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 75
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
       "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3439,42 +2509,6 @@
     },
     {
       "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Winter Storm Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 70
-    },
-    {
-      "title": "High Wind Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3486,49 +2520,7 @@
       "score": 65
     },
     {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flood Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Flash Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 75
-    },
-    {
-      "title": "Freeze Watch",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 65
-    },
-    {
-      "title": "Freeze Warning",
+      "title": "High Wind Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3540,7 +2532,7 @@
       "score": 65
     },
     {
-      "title": "Freeze Warning",
+      "title": "Freeze Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3630,36 +2622,6 @@
       "score": 80
     },
     {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
       "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3675,67 +2637,7 @@
       "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
       "score": 65
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Flood Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
     },
     {
       "title": "Flood Warning",
@@ -3840,6 +2742,732 @@
       "score": 80
     },
     {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "type": "conflict",
+      "classification": "conflict_report",
+      "score": 75
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "type": "conflict",
+      "classification": "conflict_report",
+      "score": 75
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 70
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
       "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3864,6 +3492,138 @@
       "score": 65
     },
     {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Red Flag Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Heavy Freezing Spray Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
       "title": "Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
@@ -3912,7 +3672,169 @@
       "score": 65
     },
     {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flash Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 75
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Freeze Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Freeze Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flash Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 75
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
@@ -3930,168 +3852,254 @@
       "score": 80
     },
     {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Flood Watch",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Storm Warning",
-      "type": "weather_alert",
-      "classification": "severe_weather_alert",
-      "score": 80
-    },
-    {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Winter Storm Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     },
     {
-      "title": "Heavy Freezing Spray Warning",
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Winter Storm Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "High Wind Watch",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 65
+    },
+    {
+      "title": "Flood Warning",
+      "type": "weather_alert",
+      "classification": "severe_weather_alert",
+      "score": 80
+    },
+    {
+      "title": "Flood Warning",
       "type": "weather_alert",
       "classification": "severe_weather_alert",
       "score": 65
     }
   ],
   "regional_summary": {
-    "Indo-Pacific": {
-      "region": "Indo-Pacific",
-      "event_count": 1,
-      "highest_threat": "HIGH",
-      "threat_score": 65,
-      "activity_level": "LOW",
-      "events": [
-        "Trump says he will not sign bill that puts tight limits on AI chip exports"
-      ]
-    },
     "Unknown": {
       "region": "Unknown",
-      "event_count": 162,
+      "event_count": 161,
       "highest_threat": "CRITICAL",
       "threat_score": 95,
       "activity_level": "SEVERE",
       "events": [
-        "M5.6 earthquake — 295 km E of Levuka, Fiji",
-        "M4.5 earthquake — 27 km NNW of Coquimbo, Chile",
-        "M2.8 earthquake — 23 km S of Nanwalek, Alaska",
-        "M2.5 earthquake — 106 km SE of Ugashik, Alaska",
-        "Green forest fire notification in South Sudan",
-        "Green forest fire notification in Central African Republic",
-        "M4.4 earthquake — 122 km E of Kokopo, Papua New Guinea",
-        "M4.5 earthquake — 289 km ESE of Attu Station, Alaska",
-        "M5 earthquake — 29 km W of Fry, Greece",
-        "M4.1 earthquake — 87 km SE of Unalaska, Alaska",
-        "M3.1 earthquake — 80 km S of Kokhanok, Alaska",
-        "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-        "UN envoy urges stronger protection for children caught in armed conflict",
-        "12 reasons to be optimistic about global health in 2027",
-        "Afghanistan faces deepening humanitarian crisis in 2027",
-        "US military attack on Cuba violates international law says UN chief",
-        "M2.7 earthquake — 61 km W of Anchor Point, Alaska",
-        "M2.9 earthquake — 116 km ESE of Akutan, Alaska",
-        "Green flood alert in Brazil",
-        "M2.6 earthquake — 51 km S of Kokhanok, Alaska",
-        "M3.18 earthquake — 6 km NNW of Delta, B.C., MX",
-        "M2.96 earthquake — 72 km S of Guánica, Puerto Rico",
-        "M3.1 earthquake — 10 km SSE of Midland, Texas",
-        "M4.9 earthquake — Fiji region",
         "M2.97 earthquake — 17 km NE of Milford, Utah",
         "M4.5 earthquake — 18 km ESE of Jurm, Afghanistan",
         "M3.43 earthquake — 99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
@@ -4202,6 +4210,7 @@
         "Bonding at Bite Club: The shark attack survivor group you hope to never join",
         "M2.82 earthquake — 4 km NW of Orocovis, Puerto Rico",
         "M2.7 earthquake — 38 km S of Mina, Nevada",
+        "M2.6 earthquake — 71 km SSE of Adak, Alaska",
         "M5.1 earthquake — South Indian Ocean",
         "M2.7 earthquake — 37 km W of Anchor Point, Alaska",
         "M5.4 earthquake — 62 km NNE of Hihifo, Tonga",
@@ -4211,88 +4220,64 @@
         "M2.58 earthquake — 8 km NNE of Middlesboro, Kentucky",
         "M2.7 earthquake — 91 km SSE of Akutan, Alaska",
         "M3.04 earthquake — 11 km NW of Rincón, Puerto Rico",
+        "M3.3 earthquake — 107 km SE of Akutan, Alaska",
         "M2.8 earthquake — 239 km WSW of Adak, Alaska",
         "M2.6 earthquake — 75 km SSE of Unalaska, Alaska",
         "M2.45 earthquake — 21 km NE of Willits, CA",
         "M2.8 earthquake — 79 km S of False Pass, Alaska",
         "M3.9 earthquake — Rat Islands, Aleutian Islands, Alaska",
+        "M2.9 earthquake — 210 km WSW of Adak, Alaska",
         "M4.1 earthquake — 28 km WNW of La Ligua, Chile",
         "M2.53 earthquake — 2 km SW of Pāhala, Hawaii",
+        "M2.7 earthquake — 93 km SSE of Akutan, Alaska",
         "M4.6 earthquake — 273 km E of Levuka, Fiji",
         "M3.5 earthquake — 55 km ESE of King Salmon, Alaska",
         "M3.3 earthquake — 236 km WSW of Adak, Alaska",
         "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
         "M4.5 earthquake — Southwest Indian Ridge",
         "M6 earthquake — 144 km S of Boyolangu, Indonesia",
         "M2.67 earthquake — 3 km ESE of The Geysers, CA",
+        "M2.6 earthquake — 38 km SSE of Funny River, Alaska",
         "M3.34 earthquake — 3 km E of Maria Antonia, Puerto Rico",
         "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
         "Green forest fire notification in Argentina",
+        "M2.6 earthquake — 26 km SSW of Nanwalek, Alaska",
         "M3.16 earthquake — 10 km WSW of Manhattan Beach, CA",
-        "M2.5 earthquake — 74 km E of Port Alsworth, Alaska"
+        "M2.6 earthquake — 55 km ENE of Pedro Bay, Alaska",
+        "M4.6 earthquake — 15 km SSW of Methóni, Greece",
+        "M2.6 earthquake — 73 km ENE of Port Alsworth, Alaska",
+        "M2.5 earthquake — 37 km NNW of Paxson, Alaska",
+        "M2.8 earthquake — 68 km SSW of Adak, Alaska",
+        "M4.3 earthquake — 7 km ENE of Palaiá Epídavros, Greece",
+        "M3.9 earthquake — 37 km NNW of Valdez, Alaska",
+        "M4.7 earthquake — 23 km ESE of Flor de Cacao, Mexico",
+        "M4.3 earthquake — 127 km NNE of Savannah Bight, Honduras",
+        "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "M2.74 earthquake — 2 km WSW of Pāhala, Hawaii",
+        "M5.1 earthquake — 248 km ESE of Biak, Indonesia",
+        "Green forest fire notification in Nigeria",
+        "M3.3 earthquake — 32 km NE of Pinnacles, CA",
+        "M4.7 earthquake — 73 km SW of Lixoúri, Greece",
+        "M2.65 earthquake — 16 km ESE of Pāhala, Hawaii",
+        "M2.48 earthquake — 31 km SW of Petrolia, CA"
       ]
     },
     "Americas": {
       "region": "Americas",
-      "event_count": 1391,
+      "event_count": 1465,
       "highest_threat": "CRITICAL",
       "threat_score": 100,
       "activity_level": "SEVERE",
       "events": [
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Flood Watch",
-        "High Surf Advisory",
-        "High Surf Advisory",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Flood Watch",
-        "Flood Watch",
-        "Flood Watch",
-        "Flood Warning",
-        "Flood Warning",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Flood Warning",
-        "Flood Watch",
-        "Flood Watch",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
         "Flood Watch",
         "Flood Watch",
         "High Surf Advisory",
         "High Surf Warning",
         "High Surf Advisory",
         "High Surf Advisory",
-        "Flood Watch",
         "Coastal Flood Watch",
-        "Beach Hazards Statement",
         "Coastal Flood Watch",
-        "Beach Hazards Statement",
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
@@ -4311,7 +4296,6 @@
         "Winter Storm Watch",
         "Winter Storm Watch",
         "Winter Storm Watch",
-        "Flood Warning",
         "Flood Warning",
         "Flood Watch",
         "Flood Watch",
@@ -4348,14 +4332,10 @@
         "Gale Watch",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Flood Warning",
-        "Flood Warning",
         "Small Craft Advisory",
         "Gale Watch",
-        "Winter Storm Watch",
         "Blizzard Warning",
         "Blizzard Warning",
-        "Flood Watch",
         "Winter Storm Watch",
         "Winter Storm Watch",
         "Flood Watch",
@@ -4380,7 +4360,6 @@
         "Blizzard Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
@@ -4404,19 +4383,14 @@
         "Winter Weather Advisory",
         "Wind Advisory",
         "Flood Warning",
-        "Flood Warning",
         "Blizzard Warning",
         "Blizzard Warning",
-        "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Watch",
-        "Flood Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
@@ -4431,7 +4405,6 @@
         "Winter Storm Watch",
         "Winter Storm Watch",
         "Wind Advisory",
-        "Flood Watch",
         "Blizzard Warning",
         "Winter Storm Warning",
         "Winter Storm Watch",
@@ -4449,7 +4422,6 @@
         "Winter Storm Watch",
         "Winter Storm Watch",
         "Winter Storm Watch",
-        "High Wind Watch",
         "High Wind Watch",
         "Flood Watch",
         "Flood Watch",
@@ -4490,14 +4462,11 @@
         "Winter Storm Warning",
         "Flood Watch",
         "Flood Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
-        "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
@@ -4517,9 +4486,6 @@
         "Winter Storm Warning",
         "Flood Warning",
         "Flood Warning",
-        "Rip Current Statement",
-        "Rip Current Statement",
-        "Rip Current Statement",
         "Flood Watch",
         "Flood Watch",
         "High Wind Watch",
@@ -4528,15 +4494,11 @@
         "Winter Storm Watch",
         "Winter Storm Watch",
         "Flood Warning",
-        "Winter Storm Warning",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
         "Gale Watch",
         "Small Craft Advisory",
         "High Surf Advisory",
         "Wind Advisory",
         "Wind Advisory",
-        "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "High Surf Warning",
@@ -4552,8 +4514,6 @@
         "Flood Warning",
         "Flood Watch",
         "Flood Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
         "High Wind Watch",
         "High Wind Warning",
         "Winter Storm Warning",
@@ -4578,12 +4538,6 @@
         "Winter Storm Watch",
         "Wind Advisory",
         "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "High Surf Advisory",
@@ -4594,9 +4548,6 @@
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Rip Current Statement",
-        "Rip Current Statement",
-        "Rip Current Statement",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
         "High Wind Watch",
@@ -4606,13 +4557,9 @@
         "Flood Warning",
         "Winter Storm Watch",
         "Winter Storm Watch",
-        "Wind Advisory",
         "Winter Storm Warning",
         "Winter Storm Watch",
         "Winter Storm Warning",
-        "Winter Storm Warning",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
@@ -4663,11 +4610,6 @@
         "Storm Watch",
         "Gale Watch",
         "Storm Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Rip Current Statement",
-        "Rip Current Statement",
-        "Rip Current Statement",
         "Flood Warning",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
@@ -4676,29 +4618,13 @@
         "Winter Storm Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Freeze Watch",
-        "Frost Advisory",
         "Small Craft Advisory",
-        "Frost Advisory",
-        "Frost Advisory",
-        "Freeze Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Gale Warning",
         "Small Craft Advisory",
         "Rip Current Statement",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
-        "Winter Weather Advisory",
         "Blizzard Warning",
-        "Winter Weather Advisory",
-        "Winter Storm Warning",
-        "Winter Weather Advisory",
         "Flood Watch",
         "Flood Watch",
         "Blizzard Warning",
@@ -4712,7 +4638,6 @@
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
-        "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Coastal Flood Advisory",
         "High Surf Advisory",
@@ -4751,7 +4676,6 @@
         "High Wind Warning",
         "Small Craft Advisory",
         "Gale Watch",
-        "Small Craft Advisory",
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
@@ -4767,9 +4691,6 @@
         "Flood Watch",
         "Flood Watch",
         "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
@@ -4778,10 +4699,8 @@
         "Winter Storm Watch",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Winter Storm Warning",
         "Flood Watch",
         "Flood Watch",
-        "Flood Warning",
         "Winter Weather Advisory",
         "Winter Storm Watch",
         "High Surf Advisory",
@@ -4795,9 +4714,7 @@
         "Hazardous Seas Warning",
         "Hazardous Seas Warning",
         "Storm Watch",
-        "Small Craft Advisory",
         "Storm Watch",
-        "Small Craft Advisory",
         "Gale Watch",
         "Storm Watch",
         "Gale Watch",
@@ -4806,7 +4723,6 @@
         "Hazardous Seas Warning",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
-        "Small Craft Advisory",
         "Small Craft Advisory",
         "Rip Current Statement",
         "Winter Weather Advisory",
@@ -4822,7 +4738,6 @@
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Wind Advisory",
         "Hazardous Seas Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
@@ -4830,10 +4745,8 @@
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
-        "Small Craft Advisory",
         "Winter Storm Watch",
         "Winter Storm Watch",
-        "Winter Weather Advisory",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
@@ -4841,19 +4754,11 @@
         "Flood Watch",
         "Winter Storm Warning",
         "Winter Weather Advisory",
-        "Small Craft Advisory",
         "Flood Watch",
         "Flood Watch",
         "Flood Warning",
-        "Frost Advisory",
         "Freeze Watch",
         "Freeze Watch",
-        "Freeze Warning",
-        "Frost Advisory",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
@@ -4878,10 +4783,7 @@
         "Dense Fog Advisory",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
-        "Winter Weather Advisory",
         "Dense Fog Advisory",
-        "Flood Warning",
-        "Flood Warning",
         "Dense Fog Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
@@ -4892,17 +4794,12 @@
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Hazardous Seas Warning",
         "Hazardous Seas Warning",
         "Hazardous Seas Warning",
-        "Wind Advisory",
-        "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
@@ -4926,13 +4823,10 @@
         "Gale Watch",
         "Small Craft Advisory",
         "Gale Watch",
-        "Small Craft Advisory",
         "Gale Watch",
         "Gale Watch",
         "Small Craft Advisory",
         "Gale Watch",
-        "Winter Weather Advisory",
-        "Flood Advisory",
         "High Wind Watch",
         "Rip Current Statement",
         "Small Craft Advisory",
@@ -4945,9 +4839,6 @@
         "Blizzard Warning",
         "Wind Advisory",
         "Wind Advisory",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
@@ -4985,95 +4876,14 @@
         "Wind Advisory",
         "Winter Weather Advisory",
         "Wind Advisory",
-        "Small Craft Advisory",
-        "Winter Weather Advisory",
-        "Small Craft Advisory",
-        "Air Quality Alert",
-        "High Wind Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Rip Current Statement",
-        "High Wind Watch",
-        "High Wind Watch",
-        "High Wind Watch",
-        "High Wind Watch",
-        "High Wind Watch",
-        "Winter Storm Warning",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Winter Storm Watch",
-        "Frost Advisory",
-        "Frost Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Wind Advisory",
-        "Wind Advisory",
-        "High Wind Watch",
         "Winter Weather Advisory",
         "Winter Storm Warning",
         "Winter Weather Advisory",
         "Wind Advisory",
         "Wind Advisory",
+        "High Wind Watch",
+        "Wind Advisory",
+        "Wind Advisory",
         "Wind Advisory",
         "Wind Advisory",
         "Flood Watch",
@@ -5082,165 +4892,8 @@
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
-        "Flood Watch",
-        "Air Quality Alert",
-        "Air Quality Alert",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Avalanche Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Avalanche Warning",
-        "Avalanche Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Storm Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Brisk Wind Advisory",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Storm Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Gale Warning",
         "Flood Watch",
         "Dense Fog Advisory",
-        "Winter Storm Warning",
-        "Winter Storm Warning",
-        "Blizzard Warning",
-        "Special Weather Statement",
-        "Gale Warning",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
         "Coastal Flood Advisory",
         "High Surf Warning",
         "High Surf Warning",
@@ -5248,22 +4901,14 @@
         "High Surf Advisory",
         "Coastal Flood Advisory",
         "High Surf Advisory",
-        "Flood Watch",
-        "Flood Watch",
         "Beach Hazards Statement",
         "Beach Hazards Statement",
         "Coastal Flood Advisory",
-        "Flood Watch",
         "Cold Weather Advisory",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Blizzard Warning",
         "High Wind Warning",
-        "Winter Storm Warning",
-        "Blizzard Warning",
-        "Winter Storm Warning",
-        "Blizzard Warning",
-        "Winter Storm Warning",
         "Hazardous Seas Warning",
         "Small Craft Advisory",
         "Winter Storm Warning",
@@ -5282,14 +4927,11 @@
         "Coastal Flood Advisory",
         "High Wind Warning",
         "Wind Advisory",
-        "Winter Storm Warning",
-        "Marine Weather Statement",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
-        "Marine Weather Statement",
         "Winter Storm Warning",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
@@ -5297,10 +4939,7 @@
         "Winter Weather Advisory",
         "Winter Storm Warning",
         "Winter Weather Advisory",
-        "Flood Advisory",
-        "Flood Advisory",
         "High Surf Advisory",
-        "Small Craft Advisory",
         "Winter Weather Advisory",
         "Winter Storm Warning",
         "Winter Storm Warning",
@@ -5310,8 +4949,6 @@
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
-        "Wind Advisory",
-        "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Storm Warning",
@@ -5319,8 +4956,6 @@
         "High Wind Warning",
         "Flood Watch",
         "Flood Watch",
-        "Air Quality Alert",
-        "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Winter Storm Warning",
@@ -5330,38 +4965,13 @@
         "Winter Weather Advisory",
         "Winter Weather Advisory",
         "Flood Advisory",
-        "Special Marine Warning",
         "Dense Fog Advisory",
-        "Special Marine Warning",
-        "Winter Storm Watch",
-        "Special Weather Statement",
         "Small Craft Advisory",
-        "Special Weather Statement",
-        "Small Craft Advisory",
-        "Special Weather Statement",
-        "Special Weather Statement",
-        "Rip Current Statement",
-        "Winter Storm Watch",
-        "Winter Weather Advisory",
         "Dense Fog Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
@@ -5370,26 +4980,225 @@
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Flood Watch",
-        "Dense Fog Advisory",
-        "Special Weather Statement",
         "Wind Advisory",
         "Dense Fog Advisory",
-        "Winter Weather Advisory",
         "Winter Storm Warning",
         "Winter Storm Warning",
-        "Winter Storm Warning",
-        "Winter Weather Advisory",
-        "Winter Storm Watch",
-        "Winter Storm Warning",
-        "Winter Storm Warning",
-        "Winter Storm Watch",
-        "Rip Current Statement",
+        "High Wind Watch",
+        "High Wind Watch",
         "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Hazardous Seas Warning",
+        "Hazardous Seas Warning",
+        "Blizzard Warning",
+        "Winter Weather Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Freeze Watch",
+        "Freeze Watch",
+        "Freeze Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Hazardous Seas Warning",
+        "Hazardous Seas Warning",
+        "Hazardous Seas Warning",
+        "Gale Watch",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Watch",
+        "Small Craft Advisory",
+        "Gale Watch",
+        "Gale Watch",
+        "Gale Watch",
+        "Small Craft Advisory",
+        "Gale Watch",
+        "Small Craft Advisory",
+        "Wind Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
+        "Wind Advisory",
+        "High Wind Warning",
+        "High Wind Warning",
+        "High Wind Watch",
+        "Wind Advisory",
         "High Wind Watch",
         "High Wind Watch",
+        "High Wind Watch",
+        "Wind Advisory",
+        "Wind Advisory",
+        "High Wind Watch",
+        "Wind Advisory",
+        "Wind Advisory",
+        "High Wind Warning",
+        "Flood Watch",
+        "Flood Warning",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Flood Warning",
+        "Dense Fog Advisory",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Red Flag Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
         "Flood Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
+        "High Surf Advisory",
+        "Wind Advisory",
+        "Rip Current Statement",
+        "Rip Current Statement",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Watch",
+        "Winter Storm Watch",
+        "Winter Storm Watch",
+        "Winter Storm Watch",
+        "High Wind Watch",
+        "High Wind Watch",
+        "High Wind Watch",
+        "High Wind Watch",
+        "High Wind Watch",
+        "Winter Storm Watch",
+        "Winter Storm Watch",
+        "Winter Storm Watch",
+        "Small Craft Advisory",
+        "Flood Watch",
+        "Air Quality Alert",
+        "Air Quality Alert",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Avalanche Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Avalanche Warning",
+        "Small Craft Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Small Craft Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Small Craft Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Heavy Freezing Spray Warning",
+        "Brisk Wind Advisory",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Blizzard Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
@@ -5398,57 +5207,48 @@
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Hazardous Seas Warning",
-        "Hazardous Seas Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Winter Storm Warning",
+        "Blizzard Warning",
+        "Winter Storm Warning",
+        "Blizzard Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Flood Advisory",
+        "Flood Advisory",
+        "Air Quality Alert",
+        "Winter Storm Watch",
+        "Small Craft Advisory",
+        "Rip Current Statement",
+        "Winter Storm Watch",
+        "Winter Weather Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Watch",
+        "Winter Storm Watch",
+        "Rip Current Statement",
+        "Small Craft Advisory",
         "High Surf Advisory",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
         "Flood Watch",
-        "Blizzard Warning",
-        "Winter Weather Advisory",
-        "Wind Advisory",
-        "Wind Advisory",
-        "Dense Fog Advisory",
-        "Dense Fog Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Flash Flood Warning",
-        "Freeze Watch",
-        "Freeze Warning",
-        "Freeze Watch",
-        "Frost Advisory",
-        "Freeze Warning",
-        "Frost Advisory",
-        "Frost Advisory",
-        "Freeze Watch",
-        "Flood Watch",
-        "Flood Watch",
-        "Hazardous Seas Warning",
-        "Hazardous Seas Warning",
-        "Hazardous Seas Warning",
-        "Special Weather Statement",
-        "Gale Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Watch",
-        "Small Craft Advisory",
-        "Gale Watch",
-        "Gale Watch",
-        "Gale Watch",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Gale Watch",
-        "Small Craft Advisory",
-        "Flood Advisory",
-        "Wind Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Winter Weather Advisory",
-        "Dense Fog Advisory",
-        "Dense Fog Advisory",
-        "Flood Advisory",
         "High Surf Advisory",
         "Coastal Flood Advisory",
         "High Surf Warning",
@@ -5457,184 +5257,489 @@
         "High Surf Advisory",
         "Coastal Flood Advisory",
         "Coastal Flood Advisory",
-        "Wind Advisory",
-        "High Wind Warning",
-        "High Wind Warning",
-        "High Wind Watch",
-        "Wind Advisory",
-        "High Wind Watch",
-        "High Wind Watch",
-        "High Wind Watch",
-        "Wind Advisory",
-        "Wind Advisory",
-        "High Wind Watch",
-        "Wind Advisory",
-        "Wind Advisory",
-        "High Wind Warning",
-        "Special Weather Statement",
-        "Dense Fog Advisory",
-        "Dense Fog Advisory",
-        "Flood Watch",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
-        "Dense Fog Advisory",
-        "Dense Fog Advisory",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Brisk Wind Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Hurricane Force Wind Warning",
+        "Gale Warning",
+        "Heavy Freezing Spray Warning",
+        "Brisk Wind Advisory",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Hurricane Force Wind Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
+        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Wind Advisory",
         "Small Craft Advisory",
         "Gale Warning",
         "Gale Warning",
+        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
         "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
-        "Small Craft Advisory",
+        "Gale Warning",
         "Flood Warning",
-        "Special Weather Statement",
+        "Rip Current Statement",
+        "Rip Current Statement",
         "Dense Fog Advisory",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
         "Winter Storm Warning",
         "Winter Weather Advisory",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Advisory",
-        "Flood Warning",
-        "Flood Warning",
-        "Flood Warning",
-        "Red Flag Warning",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Storm Watch",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
         "Small Craft Advisory",
         "Flood Warning",
+        "Special Weather Statement",
+        "Special Weather Statement",
+        "Special Weather Statement",
         "Flood Warning",
         "Special Weather Statement",
         "Flood Warning",
         "Flood Warning",
+        "Avalanche Warning",
+        "Flood Warning",
+        "Flood Warning",
+        "Avalanche Warning",
+        "Flood Watch",
+        "Flood Watch",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
         "Flood Warning",
+        "Flood Watch",
+        "Flood Warning",
+        "Flood Watch",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Watch",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Dense Fog Advisory",
+        "Wind Advisory",
+        "Red Flag Warning",
+        "Gale Warning",
+        "Gale Warning",
         "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Heavy Freezing Spray Warning",
+        "Hurricane Force Wind Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Brisk Wind Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Small Craft Advisory",
+        "Heavy Freezing Spray Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Heavy Freezing Spray Warning",
+        "Small Craft Advisory",
+        "Storm Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Gale Warning",
+        "Hurricane Force Wind Warning",
+        "Gale Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Heavy Freezing Spray Warning",
+        "Storm Warning",
+        "Storm Warning",
+        "Flood Warning",
+        "Flood Advisory",
+        "Flood Warning",
+        "Flood Warning",
+        "Flood Advisory",
         "Small Craft Advisory",
         "High Surf Advisory",
-        "Wind Advisory",
+        "High Surf Advisory",
+        "Special Weather Statement",
+        "Special Weather Statement",
         "Flood Warning",
         "Flood Warning",
-        "Rip Current Statement",
-        "Rip Current Statement",
         "Flood Warning",
-        "Flood Warning",
-        "Brisk Wind Advisory",
+        "Flash Flood Warning",
+        "High Wind Warning",
+        "High Wind Warning",
+        "High Wind Warning",
+        "High Wind Warning",
+        "Winter Storm Watch",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
         "Flood Advisory",
-        "Flood Watch",
-        "Storm Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
+        "Dense Fog Advisory",
+        "High Wind Watch",
+        "High Wind Watch",
         "Gale Warning",
         "Small Craft Advisory",
-        "Storm Warning",
-        "Hurricane Force Wind Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
         "Gale Warning",
-        "Heavy Freezing Spray Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Flood Advisory",
+        "Flood Advisory",
+        "Freeze Watch",
+        "Freeze Watch",
+        "Marine Weather Statement",
+        "Flash Flood Warning",
+        "Avalanche Warning",
         "Brisk Wind Advisory",
-        "Heavy Freezing Spray Warning",
+        "Brisk Wind Advisory",
+        "Cold Weather Advisory",
+        "Cold Weather Advisory",
+        "High Wind Warning",
+        "Blizzard Warning",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Beach Hazards Statement",
+        "Beach Hazards Statement",
+        "Coastal Flood Advisory",
+        "Flood Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Special Weather Statement",
+        "Special Weather Statement",
+        "Blizzard Warning",
+        "Flood Watch",
+        "Flood Watch",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Flood Advisory",
+        "Dense Fog Advisory",
+        "Special Weather Statement",
+        "Flood Watch",
+        "Flood Watch",
+        "Dense Fog Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
         "Storm Warning",
+        "Small Craft Advisory",
         "Storm Warning",
-        "Storm Warning",
+        "Small Craft Advisory",
         "Gale Warning",
-        "Storm Warning",
-        "Gale Warning",
-        "Storm Warning",
         "Gale Warning",
         "Gale Warning",
-        "Heavy Freezing Spray Warning",
-        "Storm Warning",
         "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Heavy Freezing Spray Warning",
-        "Hurricane Force Wind Warning",
-        "Storm Warning",
-        "Storm Warning",
         "Gale Warning",
         "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
-        "Heavy Freezing Spray Warning",
         "Gale Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
-        "Storm Warning",
         "Small Craft Advisory",
         "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Special Weather Statement",
+        "Flood Watch",
         "Gale Warning",
-        "Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Special Weather Statement",
         "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Blizzard Warning",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Hazardous Seas Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Special Weather Statement",
+        "Flood Warning",
+        "Special Weather Statement",
+        "Special Weather Statement",
+        "Small Craft Advisory",
+        "Hazardous Seas Warning",
+        "Small Craft Advisory",
+        "Hazardous Seas Warning",
+        "Dense Fog Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Small Craft Advisory",
         "Gale Warning",
+        "Small Craft Advisory",
         "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Winter Weather Advisory",
+        "Winter Storm Watch",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "High Wind Watch",
+        "High Wind Warning",
+        "High Wind Warning",
+        "Wind Advisory",
+        "Wind Advisory",
+        "High Wind Warning",
+        "Wind Advisory",
+        "High Wind Watch",
+        "Wind Advisory",
+        "High Wind Watch",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Weather Advisory",
+        "Winter Storm Warning",
+        "Flood Warning",
+        "Flood Watch",
+        "Flood Watch",
+        "Flood Watch",
+        "Small Craft Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "High Wind Warning",
+        "Flood Advisory",
+        "High Surf Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Special Weather Statement",
+        "Hazardous Seas Warning",
+        "Hazardous Seas Warning",
+        "Hazardous Seas Warning",
+        "Winter Storm Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Watch",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Watch",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Gale Watch",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Wind Advisory",
+        "Winter Storm Warning",
+        "Coastal Flood Advisory",
+        "Small Craft Advisory",
+        "High Surf Advisory",
+        "Coastal Flood Advisory",
+        "High Surf Warning",
+        "High Surf Advisory",
+        "High Surf Warning",
+        "Coastal Flood Advisory",
+        "Coastal Flood Advisory",
+        "Marine Weather Statement",
+        "Wind Advisory",
+        "High Wind Watch",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
+        "Wind Advisory",
         "Gale Warning",
         "Gale Warning",
         "Small Craft Advisory",
         "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
         "Small Craft Advisory",
-        "Heavy Freezing Spray Warning",
         "Gale Warning",
-        "Gale Warning"
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Gale Warning",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Coastal Flood Advisory",
+        "Coastal Flood Advisory",
+        "Coastal Flood Advisory",
+        "High Surf Advisory",
+        "Coastal Flood Advisory",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
+        "Dense Fog Advisory",
+        "Wind Advisory",
+        "Small Craft Advisory",
+        "Small Craft Advisory",
+        "Rip Current Statement",
+        "Flood Warning",
+        "Flood Warning"
       ]
     },
     "Europe": {
       "region": "Europe",
-      "event_count": 4,
+      "event_count": 5,
       "highest_threat": "CRITICAL",
       "threat_score": 95,
       "activity_level": "ACTIVE",
@@ -5642,7 +5747,18 @@
         "Putin admits Russian cruise missile entered Finnish airspace",
         "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
         "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+        "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold"
+      ]
+    },
+    "Middle East": {
+      "region": "Middle East",
+      "event_count": 1,
+      "highest_threat": "HIGH",
+      "threat_score": 75,
+      "activity_level": "LOW",
+      "events": [
+        "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
       ]
     }
   },
